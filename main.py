@@ -91,7 +91,7 @@ def run():
     products = prefer_budget(products)
     history.save_candidates(products, keyword)
     history_id, product = history.reserve(products, keyword, os.environ.get('AUTOMATION_RUN_KEY'),
-                                           int(os.environ.get('PRODUCT_COOLDOWN_DAYS', '30')))
+                                           int(os.environ.get('PRODUCT_COOLDOWN_DAYS', '3')))
     if product is None:
         print('검색된 상품이 모두 최근 게시·선택 이력에 있어 이번 실행은 건너뜁니다.')
         raise SystemExit(2)

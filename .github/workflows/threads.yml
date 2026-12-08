@@ -198,6 +198,5 @@ jobs:
           PAGES_DEPLOY_OUTCOME: ${{ steps.pages_deploy.outcome }}
         run: |
           if [ "$PAGES_DEPLOY_OUTCOME" != "success" ]; then
-            echo '홈페이지 배포 또는 공개 주소 확인에 실패했습니다.' >&2
-            exit 1
+            echo '::warning::홈페이지 배포 또는 공개 주소 확인에 실패했습니다. Threads 게시 결과와는 별개로 확인이 필요합니다.'
           fi
