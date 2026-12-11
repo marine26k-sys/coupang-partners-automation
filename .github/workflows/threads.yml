@@ -27,7 +27,7 @@ on:
         default: false
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: sallim-threads-publish
@@ -61,6 +61,14 @@ jobs:
             sallim-catalog-prices-
             sallim-threads-state-v2-
       - run: pip install -r requirements.txt
+      - name: Threads 인증 상태 복원
+        env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          THREADS_TOKEN_EXPIRES_AT: ${{ secrets.THREADS_TOKEN_EXPIRES_AT }}
+          THREADS_TOKEN_REFRESHED_AT: ${{ secrets.THREADS_TOKEN_REFRESHED_AT }}
+          THREADS_TOKEN_ENCRYPTION_KEY: ${{ secrets.THREADS_TOKEN_ENCRYPTION_KEY }}
+        run: python threads_auth_state.py --restore
       - name: 테스트
         run: python -m unittest discover -s tests -v
       - name: 상품 가격 기록 갱신
@@ -149,10 +157,6 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash' }}
           GEMINI_FALLBACK_MODEL: ${{ vars.GEMINI_FALLBACK_MODEL || 'gemini-3.5-flash-lite' }}
-          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
-          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
-          THREADS_TOKEN_EXPIRES_AT: ${{ secrets.THREADS_TOKEN_EXPIRES_AT }}
-          THREADS_TOKEN_REFRESHED_AT: ${{ secrets.THREADS_TOKEN_REFRESHED_AT }}
         run: python main.py
       - name: 발행 일시 오류 안전 재시도
         id: retry
@@ -166,13 +170,21 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash' }}
           GEMINI_FALLBACK_MODEL: ${{ vars.GEMINI_FALLBACK_MODEL || 'gemini-3.5-flash-lite' }}
-          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
-          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
-          THREADS_TOKEN_EXPIRES_AT: ${{ secrets.THREADS_TOKEN_EXPIRES_AT }}
-          THREADS_TOKEN_REFRESHED_AT: ${{ secrets.THREADS_TOKEN_REFRESHED_AT }}
         run: |
           echo '같은 예약 키로 한 번 재시도합니다. 이미 게시됐거나 결과가 불확실하면 중복 방지 기록이 재게시를 막습니다.'
           python main.py
+      - name: Threads 인증 상태 암호화 저장
+        if: always()
+        env:
+          THREADS_TOKEN_ENCRYPTION_KEY: ${{ secrets.THREADS_TOKEN_ENCRYPTION_KEY }}
+        run: |
+          python threads_auth_state.py --persist
+          if git diff --quiet -- config/threads-auth.enc; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add config/threads-auth.enc
+          git commit -m 'chore: persist encrypted Threads token rotation'
+          git push origin HEAD:main
       - name: 발행 결과 최종 확인
         if: steps.publish.outcome == 'failure' && steps.retry.outcome != 'success'
         run: exit 1

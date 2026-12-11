@@ -165,11 +165,11 @@ def generate_threads_post(product_name: str, deeplink: str, observed_fact: str =
     from pathlib import Path
     voice = (Path(__file__).resolve().parent / 'config/sallim_voice.txt').read_text(encoding='utf-8')
     model = TextModel(voice + '\n이번 요청은 첫 댓글에 상품 정보를 붙일 본문 핵심 문장만 작성해. '
-        '생활 속 구체적 상황 훅 → 불편이 생기는 장면 → 확인된 상품 디테일 → 필요한 이유 → 구매 전 기준 순서의 담백한 반말 5~7줄, 260자 이내. '
-        '상품명은 프로그램이 별도 추가하므로 반복하지 마. 댓글 안내·링크 안내·가짜 경험·후기·효능·가격·할인 추정은 금지. '
-        '첫 줄은 한 문장 훅만 쓰고 설명을 붙이지 마. 문단 끝 마침표와 글머리 점을 쓰지 마. 빈 줄로 구분해. 이모지는 필요할 때만 최대 1개. 확인된 구성을 생활의 편의와 연결해. '
+        '본문은 훅 → 구체적인 사용 장면 → 확인된 상품 디테일 → 도움이 되는 이유 → 구매 전 확인 기준 순서의 담백한 반말 5~7줄, 260자 이내. '
+        '첫 줄은 상품명에 실제 들어 있는 구성·용량·재질·호환 기준 중 하나로 시작하는 짧은 한 문장 훅으로 써. 상품명은 프로그램이 별도 추가하므로 그대로 반복하지 마. '
+        '마지막 문장은 첫 댓글에 적힐 상품 정보로 확인 가능한 구매 기준을 평서형으로 남겨. 댓글 안내·링크 안내·가짜 경험·후기·효능·가격·할인 추정은 쓰지 마. '
+        '문장마다 줄을 바꾸고, 문단 끝 마침표와 글머리 점은 쓰지 마. 빈 줄로 구분해. 이모지는 1~2개만 자연스럽게 사용해. 확인된 구성을 생활의 편의와 연결해. '
         '있지·하지·잖아처럼 말을 거는 어미와 일률적인 질문형 끝맺음은 금지. 상황을 바로 서술하고 해·깔끔해·편해 같은 짧은 평서형으로 끝내. '
-        '본문에 상황을 돕는 이모지를 1~2개 넣고 2개를 넘기지 마. '
         '억지 반전·가짜 후회는 금지. 상품명·가격·링크·고지를 제외한 핵심 문장만 작성해.')
     prompt='확인된 상품명: '+product_name
     for attempt in range(3):
@@ -194,6 +194,8 @@ def build_threads_post(copy: str, product_name: str, deeplink: str, observed_fac
     body_lines = [line.strip() for line in copy.splitlines() if line.strip()]
     if len(body_lines) < 5:
         raise ValueError('본문은 훅과 선택 이유가 보이도록 5줄 이상 작성해야 합니다.')
+    if len(body_lines) > 7:
+        raise ValueError('본문은 가격 안내를 제외하고 5~7줄이어야 합니다.')
     if not deeplink.startswith('https://link.coupang.com/'):
         raise ValueError('본인 제휴 링크가 필요합니다.')
     from content_quality import validate_copy
@@ -206,8 +208,18 @@ def build_threads_post(copy: str, product_name: str, deeplink: str, observed_fac
         if match:
             before, current = (int(match.group(1).replace(',', '')), int(match.group(2).replace(',', '')))
             if before > current:
-                price_hook = f'이전 확인가보다 {before-current:,}원 내려간 상품이라 가격 변동부터 확인했어'
-    body = (price_hook+'\n\n' if price_hook else '') + copy
+                price_hook = f'{before-current:,}원 하락 · '
+    if price_hook:
+        lines = copy.splitlines()
+        first = next((i for i, line in enumerate(lines) if line.strip()), None)
+        if first is not None:
+            lines[first] = price_hook + lines[first].strip()
+            copy = '\n'.join(lines)
+    import secrets
+    guide = secrets.choice(('상품 구성은 첫 댓글에서 확인할 수 있어',
+                            '옵션 정보는 첫 댓글 상품명에서 볼 수 있어',
+                            '구매 기준이 되는 구성은 첫 댓글에 있어'))
+    body = copy.rstrip() + '\n\n' + guide
     text = body+'\n\n'+product_name+(('\n'+observed_fact) if observed_fact else '')+'\n'+deeplink+'\n\n※ '+DISCLOSURE_TEXT
     if len(text)>500:
         raise ValueError('Threads 본문이 500자를 초과했습니다.')

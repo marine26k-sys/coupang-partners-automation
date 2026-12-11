@@ -13,12 +13,15 @@ HOUSEHOLD_TERMS = (
     '주방', '키친', '냄비', '팬', '용기', '밀폐', '랩', '종이호일', '키친타월',
     '수납', '정리', '리빙', '생활', '청소', '세제', '휴지', '화장지', '물티슈',
     '쓰레기봉투', '기저귀봉투', '마스크', '장갑', '저울', '수건', '바구니',
-    '보관', '걸이', '행주', '위생', '주방용품', '생활용품', '매직캔'
+    '보관', '걸이', '행주', '위생', '주방용품', '생활용품', '매직캔',
+    '정리함', '수납함', '수세미', '싱크대', '식기건조대', '청소포', '롤백',
+    '보관함', '빨래', '건조대', '분리수거', '휴지통'
 )
 NON_HOUSEHOLD_TERMS = (
     # 식품·음료·건강식품
     '사과', '과일', '배즙', '주스', '쥬스', '콜라', '커피', '라면', '과자',
     '김치', '쌀 ', '쌀(', '쌀20', '고기', '돈까스', '간식', '비타민', '프로틴',
+    '먹는샘물', '생수', '샘물', '음료수', '탄산수', '우유',
     # 의류·패션·유아 의류
     '팬츠', '바지', '레깅스', '티셔츠', '맨투맨', '후드티', '원피스', '스커트',
     '양말', '속옷', '브라', '잠옷', '의류', '아동복', '유아복', '점퍼', '패딩',
@@ -44,6 +47,9 @@ def editorial_candidates(products):
         if any(term in title for term in NON_HOUSEHOLD_TERMS):
             continue
         if source in ('주방용품 베스트', '생활용품 베스트'):
+            ready.append(product)
+            continue
+        if source.startswith('쿠팡 검색:') and any(term in title for term in HOUSEHOLD_TERMS):
             ready.append(product)
             continue
         if source == '골드박스':
@@ -74,6 +80,30 @@ def ranked_candidates(client, history):
     if not products:
         raise RuntimeError('골드박스·베스트 목록을 가져오지 못해 이번 발행을 중단합니다.')
     return products,preferred
+
+
+def search_fallback_candidates(client, already_seen=None):
+    """Search official Coupang affiliate results when list candidates are exhausted.
+
+    Search matches are admitted only when the product title itself clearly
+    identifies a household use; a keyword match alone is not enough.
+    """
+    terms = ('수납 정리함', '싱크대 정리', '수세미', '식기건조대', '청소포', '밀폐용기')
+    seen = set(already_seen or ())
+    found = []
+    for term in terms:
+        try:
+            rows = client.search_products(term, limit=10)
+        except Exception:
+            continue
+        for index, product in enumerate(rows, 1):
+            pid = str(product.get('productId', ''))
+            if not pid.isdigit() or pid in seen or not product.get('productName'):
+                continue
+            seen.add(pid)
+            found.append({**product, 'selectionSource': '쿠팡 검색: ' + term,
+                          'selectionRank': index})
+    return editorial_candidates(found)
 
 
 def apply_observed_signals(products, database):

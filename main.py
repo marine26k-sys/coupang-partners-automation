@@ -63,7 +63,7 @@ def run():
             return
     print("1) 쿠팡 골드박스·카테고리 베스트 조회 중...")
     from publication_history import History
-    from product_selection import ranked_candidates, apply_observed_signals, prefer_budget, editorial_candidates, MIN_PRICE_DROP_WON
+    from product_selection import ranked_candidates, search_fallback_candidates, apply_observed_signals, prefer_budget, editorial_candidates, MIN_PRICE_DROP_WON
     history = History()
     client = CoupangPartnersClient()
     products, keyword = ranked_candidates(client, history)
@@ -93,8 +93,21 @@ def run():
     history_id, product = history.reserve(products, keyword, os.environ.get('AUTOMATION_RUN_KEY'),
                                            int(os.environ.get('PRODUCT_COOLDOWN_DAYS', '3')))
     if product is None:
-        print('검색된 상품이 모두 최근 게시·선택 이력에 있어 이번 실행은 건너뜁니다.')
-        raise SystemExit(2)
+        print('베스트 목록 후보가 최근 이력에 있어 공식 쿠팡 검색으로 새 후보를 찾습니다...')
+        fallback = search_fallback_candidates(client, {str(p.get('productId')) for p in products})
+        fallback = apply_observed_signals(fallback, history.path.parent/'catalog-prices.sqlite3')
+        if os.environ.get('PRICE_DROP_ONLY', '').lower() == 'true':
+            fallback = [p for p in fallback if p.get('observedFact') and
+                        p.get('previousPrice', 0) - p.get('productPrice', 0) >= MIN_PRICE_DROP_WON]
+        fallback = [p for p in fallback if not price_anomaly(p.get('productPrice'), None)]
+        fallback = prefer_budget(fallback)
+        history.save_candidates(fallback, '공식 쿠팡 검색')
+        history_id, product = history.reserve(fallback, '공식 쿠팡 검색',
+                                               os.environ.get('AUTOMATION_RUN_KEY'),
+                                               int(os.environ.get('PRODUCT_COOLDOWN_DAYS', '3')))
+        if product is None:
+            print('공식 검색에서도 새 기준을 통과한 상품이 없어 이번 발행을 보류합니다.')
+            raise SystemExit(2)
     keyword = product['selectionSource']
     stage = 'generation'
     try:
@@ -160,6 +173,12 @@ def run():
             from content_generator import DISCLOSURE_TEXT
             validate_threads_ready(draft, DISCLOSURE_TEXT)
             print('4) Threads 게시 중...')
+            # Refresh and verify before marking a public publish attempt. An auth
+            # failure here is safe to recover and must not be recorded as uncertain.
+            from threads_api import ThreadsClient
+            preflight = ThreadsClient()
+            preflight.refresh_if_needed()
+            preflight.verify_account()
             stage = 'publication'
             history.update(history_id, 'publishing')
             try:

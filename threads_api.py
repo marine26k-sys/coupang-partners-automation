@@ -26,9 +26,15 @@ class ThreadsClient:
     def request(self, method, path, data=None):
         try:
             base = 'https://graph.threads.net' if path == 'refresh_access_token' else API
+            headers={} if path == 'refresh_access_token' else {'Authorization': 'Bearer ' + self.token}
+            params=data
+            if path == 'refresh_access_token':
+                # Meta's refresh endpoint requires the token as an access_token
+                # query parameter; it does not accept bearer-only auth here.
+                params={**(data or {}),'access_token':self.token}
             response = self.session.request(method, base + '/' + path,
-                headers={'Authorization': 'Bearer ' + self.token},
-                **({'params': data} if method == 'GET' else {'data': data}), timeout=30)
+                headers=headers,
+                **({'params': params} if method == 'GET' else {'data': params}), timeout=30)
         except requests.RequestException:
             raise ThreadsError('Threads 연결 오류: 게시 상태 확인이 필요합니다.') from None
         try:
@@ -74,8 +80,8 @@ class ThreadsClient:
                   'THREADS_TOKEN_EXPIRES_AT': str(int(now + result['expires_in'])),
                   'THREADS_TOKEN_REFRESHED_AT': str(int(now))}
         env_file = ROOT / '.env'
-        if not env_file.exists() or os.environ.get('GITHUB_ACTIONS'):
-            raise ThreadsError('Threads 토큰 갱신을 안전하게 저장할 로컬 설정이 필요합니다.')
+        if not env_file.exists():
+            env_file.touch(mode=0o600)
         os.chmod(env_file, 0o600)
         for key, value in values.items():
             set_key(str(env_file), key, value)
