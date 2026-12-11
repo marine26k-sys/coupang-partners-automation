@@ -16,6 +16,26 @@ from content_generator import generate_daily_post, generate_hook_and_recommend, 
 from mailer import send_draft_kakao
 
 
+def validate_sallim_threads_pair(pair, product_name):
+    """Final gate for the first-line, closing-line, and casual-tone rules."""
+    import re
+    body = pair.get('body', '')
+    lines = [line.strip() for line in body.splitlines() if line.strip()]
+    if len(lines) < 2:
+        raise ValueError('Threads 본문에 훅과 구매 기준이 필요합니다.')
+    first = re.sub(r'^\d[\d,]*원 하락 ·\s*', '', lines[0])
+    title_terms = re.findall(r'[가-힣A-Za-z0-9]+', product_name)
+    if not any(term.lower() in first.lower() for term in title_terms if len(term) >= 2):
+        raise ValueError('첫 줄에 상품명에서 확인되는 구체적 기준이 없습니다.')
+    formal_endings = re.compile(r'(?:한다|된다|이다|있다|하였다|했습니다|합니다|입니다|됩니다|해요|하세요)[.!。]?$')
+    if any(formal_endings.search(line) for line in lines):
+        raise ValueError('격식체 설명문은 살림셀렉트 반말 규칙과 맞지 않습니다.')
+    if not re.search(r'첫 댓글', lines[-1]) or not re.search(r'(?:확인할 수 있어|볼 수 있어|에 있어)$', lines[-1]):
+        raise ValueError('마지막 줄에 구매 기준과 첫 댓글 안내가 필요합니다.')
+    if any(mark in lines[0] for mark in ('.', '?', '!', '。', '？', '！')):
+        raise ValueError('첫 줄은 짧은 한 문장 훅으로 작성해야 합니다.')
+
+
 
 def run():
     parser = argparse.ArgumentParser()
@@ -163,6 +183,7 @@ def run():
                 deeplink, draft['productPrice'], draft['priceCapturedAt'])
             from content_generator import split_threads_post
             draft['threadsPair'] = split_threads_post(draft['threadsPost'], product_name)
+            validate_sallim_threads_pair(draft['threadsPair'], product_name)
             # The final body line doubles as a factual buying check and a brief,
             # varied pointer to the first-reply product details.
             if '호환' in product_name:
