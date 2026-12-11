@@ -21,8 +21,8 @@ def validate_sallim_threads_pair(pair, product_name):
     import re
     body = pair.get('body', '')
     lines = [line.strip() for line in body.splitlines() if line.strip()]
-    if len(lines) < 2:
-        raise ValueError('Threads 본문에 훅과 구매 기준이 필요합니다.')
+    if len(lines) != 4 or len(body) > 170:
+        raise ValueError('Threads 본문은 핵심 3줄과 구매 기준 1줄, 170자 이내여야 합니다.')
     first = re.sub(r'^\d[\d,]*원 하락 ·\s*', '', lines[0])
     title_terms = re.findall(r'[가-힣A-Za-z0-9]+', product_name)
     if not any(term.lower() in first.lower() for term in title_terms if len(term) >= 2):

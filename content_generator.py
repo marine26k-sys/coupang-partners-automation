@@ -165,9 +165,9 @@ def generate_threads_post(product_name: str, deeplink: str, observed_fact: str =
     from pathlib import Path
     voice = (Path(__file__).resolve().parent / 'config/sallim_voice.txt').read_text(encoding='utf-8')
     model = TextModel(voice + '\n이번 요청은 첫 댓글에 상품 정보를 붙일 본문 핵심 문장만 작성해. '
-        '본문은 훅 → 구체적인 사용 장면 → 확인된 상품 디테일 → 도움이 되는 이유 → 구매 전 확인 기준 순서의 담백한 반말 5~7줄, 260자 이내. '
+        '본문은 담백한 반말 3줄, 130자 이내로 써. 훅 → 필요한 사용 장면 → 확인된 특징과 편의 순서로 핵심만 남겨. '
         '첫 줄은 상품명에 실제 들어 있는 구성·용량·재질·호환 기준 중 하나로 시작하는 짧은 한 문장 훅으로 써. 상품명은 프로그램이 별도 추가하므로 그대로 반복하지 마. '
-        '마지막 문장은 첫 댓글에 적힐 상품 정보로 확인 가능한 구매 기준을 평서형으로 남겨. 댓글 안내·링크 안내·가짜 경험·후기·효능·가격·할인 추정은 쓰지 마. '
+        '구매 전 확인 기준과 첫 댓글 안내는 프로그램이 마지막 줄에 붙이므로 여기서는 쓰지 마. 같은 뜻을 반복하거나 배경 설명을 늘이지 마. 댓글 안내·링크 안내·가짜 경험·후기·효능·가격·할인 추정은 쓰지 마. '
         '문장마다 줄을 바꾸고, 문단 끝 마침표와 글머리 점은 쓰지 마. 빈 줄로 구분해. 이모지는 1~2개만 자연스럽게 사용해. 확인된 구성을 생활의 편의와 연결해. '
         '있지·하지·잖아처럼 말을 거는 어미와 일률적인 질문형 끝맺음은 금지. 상황을 바로 서술하고 해·깔끔해·편해 같은 짧은 평서형으로 끝내. '
         '억지 반전·가짜 후회는 금지. 상품명·가격·링크·고지를 제외한 핵심 문장만 작성해.')
@@ -192,10 +192,10 @@ def build_threads_post(copy: str, product_name: str, deeplink: str, observed_fac
     if not copy or 'http' in copy or any(x in copy for x in forbidden) or ai_tone or '!' in copy or not 1 <= emoji_count <= 2:
         raise ValueError('본문 문구 또는 말투 규칙을 확인하세요.')
     body_lines = [line.strip() for line in copy.splitlines() if line.strip()]
-    if len(body_lines) < 5:
-        raise ValueError('본문은 훅과 선택 이유가 보이도록 5줄 이상 작성해야 합니다.')
-    if len(body_lines) > 7:
-        raise ValueError('본문은 가격 안내를 제외하고 5~7줄이어야 합니다.')
+    if len(body_lines) < 3:
+        raise ValueError('본문은 훅·사용 장면·상품 특징을 담아 3줄 이상 작성해야 합니다.')
+    if len(body_lines) > 3 or len(copy) > 130:
+        raise ValueError('본문은 반복을 덜고 3줄, 130자 이내로 작성해야 합니다.')
     if not deeplink.startswith('https://link.coupang.com/'):
         raise ValueError('본인 제휴 링크가 필요합니다.')
     from content_quality import validate_copy
