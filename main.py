@@ -163,6 +163,17 @@ def run():
                 deeplink, draft['productPrice'], draft['priceCapturedAt'])
             from content_generator import split_threads_post
             draft['threadsPair'] = split_threads_post(draft['threadsPost'], product_name)
+            # The final body line doubles as a factual buying check and a brief,
+            # varied pointer to the first-reply product details.
+            if '호환' in product_name:
+                closing = '호환 대상은 첫 댓글 상품명에서 확인할 수 있어'
+            elif any(unit in product_name for unit in ('ml', 'L', '매', '개', '롤', '팩', '세트')):
+                closing = '구성은 첫 댓글 상품명에서 확인할 수 있어'
+            else:
+                closing = '상품명에 적힌 선택 기준은 첫 댓글에서 볼 수 있어'
+            draft['threadsPair']['body'] = draft['threadsPair']['body'].rstrip() + '\n\n' + closing
+            if len(draft['threadsPair']['body']) > 500:
+                raise ValueError('첫 댓글 안내를 포함한 본문이 500자를 초과했습니다.')
             draft['publicationFormat'] = 'pair'
         draft_path.write_text(json.dumps(draft, ensure_ascii=False, indent=2), encoding='utf-8')
         history.update(history_id, 'draft_ready', draft=draft)

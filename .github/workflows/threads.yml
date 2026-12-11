@@ -25,6 +25,11 @@ on:
         type: boolean
         required: false
         default: false
+      rotate_auth:
+        description: '노출된 인증 토큰 즉시 갱신 (필요할 때만)'
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: write
@@ -69,6 +74,9 @@ jobs:
           THREADS_TOKEN_REFRESHED_AT: ${{ secrets.THREADS_TOKEN_REFRESHED_AT }}
           THREADS_TOKEN_ENCRYPTION_KEY: ${{ secrets.THREADS_TOKEN_ENCRYPTION_KEY }}
         run: python threads_auth_state.py --restore
+      - name: Threads 인증 토큰 갱신
+        if: inputs.rotate_auth
+        run: python threads_auth_state.py --rotate
       - name: 테스트
         run: python -m unittest discover -s tests -v
       - name: 상품 가격 기록 갱신

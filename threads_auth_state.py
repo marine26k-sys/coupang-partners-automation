@@ -64,9 +64,20 @@ def restore():
     for name in FIELDS:set_key(str(env_file),name,value[name])
     github_env=os.environ.get('GITHUB_ENV')
     if github_env:
+        # Rotated long-lived tokens are not GitHub secrets; mask them before
+        # writing to GITHUB_ENV so later Actions step diagnostics cannot expose them.
+        for name in FIELDS:
+            print(f'::add-mask::{value[name]}')
         with open(github_env,'a',encoding='utf-8') as out:
             for name in FIELDS:out.write(f'{name}={value[name]}\n')
     return value
+
+
+def rotate():
+    os.environ['THREADS_TOKEN_REFRESHED_AT']='0'
+    from threads_api import ThreadsClient
+    client=ThreadsClient()
+    client.refresh_if_needed()
 
 
 def persist():
@@ -85,12 +96,14 @@ def seed(key_file):
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser();group=parser.add_mutually_exclusive_group(required=True)
-    group.add_argument('--restore',action='store_true');group.add_argument('--persist',action='store_true');group.add_argument('--seed',action='store_true')
+    group.add_argument('--restore',action='store_true');group.add_argument('--persist',action='store_true');group.add_argument('--seed',action='store_true');group.add_argument('--rotate',action='store_true')
     parser.add_argument('--key-file');args=parser.parse_args()
     if args.seed:
         if not args.key_file:parser.error('--seed requires --key-file')
         seed(args.key_file);print('암호화된 Threads 인증 상태를 만들었습니다.')
     elif args.restore:
         restore();print('Threads 인증 상태를 안전하게 복원했습니다.')
+    elif args.rotate:
+        rotate();print('Threads 인증 토큰을 갱신했습니다.')
     elif persist():print('갱신된 Threads 인증 상태를 암호화했습니다.')
     else:print('Threads 인증 상태 변경 없음')

@@ -215,11 +215,7 @@ def build_threads_post(copy: str, product_name: str, deeplink: str, observed_fac
         if first is not None:
             lines[first] = price_hook + lines[first].strip()
             copy = '\n'.join(lines)
-    import secrets
-    guide = secrets.choice(('상품 구성은 첫 댓글에서 확인할 수 있어',
-                            '옵션 정보는 첫 댓글 상품명에서 볼 수 있어',
-                            '구매 기준이 되는 구성은 첫 댓글에 있어'))
-    body = copy.rstrip() + '\n\n' + guide
+    body = copy.rstrip()
     text = body+'\n\n'+product_name+(('\n'+observed_fact) if observed_fact else '')+'\n'+deeplink+'\n\n※ '+DISCLOSURE_TEXT
     if len(text)>500:
         raise ValueError('Threads 본문이 500자를 초과했습니다.')
