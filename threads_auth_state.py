@@ -5,6 +5,7 @@ import json
 import os
 from pathlib import Path
 import secrets
+import time
 
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 from dotenv import dotenv_values, set_key
@@ -74,6 +75,10 @@ def restore():
 
 
 def rotate():
+    # The normal policy skips refreshes while a token has more than seven
+    # days left. Temporarily lower only the in-memory threshold to force one
+    # rotation; the successful refresh writes the real expiry back to .env.
+    os.environ['THREADS_TOKEN_EXPIRES_AT']=str(int(time.time()+6*86400))
     os.environ['THREADS_TOKEN_REFRESHED_AT']='0'
     from threads_api import ThreadsClient
     client=ThreadsClient()
