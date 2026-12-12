@@ -103,55 +103,302 @@
     "7455919074": 100,
     "4711812250": 101,
     "9037653959": 102,
-    "9726151373": 103
+    "9726151373": 103,
+    "8724035718": 104,
+    "7572829529": 105,
+    "8366355412": 106,
+    "9775319673": 107,
+    "6785205094": 108
   },
-  "updatedAt": "2026-10-23T18:01:06+09:00",
+  "updatedAt": "2026-12-12T10:55:00+09:00",
   "products": [
     {
-      "id": "9393602252",
-      "name": "데일리블룸 주방 팬트리 수납함, 화이트, 5개",
-      "price": 28870,
-      "image": "https://ads-partners.coupang.com/image1/jhOKXPAo-0ZolXOnjv-xjlJGmiaDSzG3FjGjUmMP_X-ZAyDIzEbaiyGZ4hGXwnaiixsWT0TLRd0zMnCC6h97O0pgT6hiE7q0acDyY7FlK49wjmd8rNYCEnCKtwxlGWRAtj4224MRuu3Ij9fRTx7ab7HpXTghqLPqUcu8bLbRgB6DQtAB3a0Hz6M9V0M--KZ41i4AvaGKq-nSVZDNE2b4G85wNf5sx44Fnbvy2gRZSyy2FneiMGwsMzmzmeLt5SI3Aa77V6s26JxmG4xhpJqLHY9Sz8uEXi4BBnPapHqLE5vqCXrWf6MKzm51CQHeG9xG7lHZd7BHQMBhtMns_fbmCAOfY9YalHzcP5CSgsVVYhFF6_DEKEoDNVko1257XI_aH3eLpDAIaFQzO5dK5y2pDm2-Yz_1oAeyzTuJ5-CMxzBUWb2WMR5oy-8DbZC2penozf0CJ8XGF2E4jIckG5RWcmH0iXB3V-ddJGnNSXEAk4tZlgtchZvjOdS3wXzBkL9ipj-V0zWVWgM=",
+      "id": "8691189421",
+      "name": "코멧 국내생산 심플한 팬트리 정리함",
+      "price": 11680,
+      "image": "https://ads-partners.coupang.com/image1/w8ZEZkk5FRYoCkUHw0WTgeNcECzhfjigzz2sYMhaXK-W1CPTWqwZM52WXz0udWXIBY3ef3dXDRBJHPhh_Ou-0Tkh1Bb0N-PAiKC2ah4KeKLcY5g5t_LzyVHS3Y0TplOuT8wcxi6EdEFIBGpdWNQkjqeqeUn8rgwrSjNDXda539Drjdj_j73DVl7p8gWEEZgZsHKta8yR6hY-9oLxOiFOJ-T_YWK660k_eCNmN7HW3f4Squ5UgrmAdflpjBYfKReB7zppL4ZG2NGr_QTApHcow_ly5HHDxkQPV1XGaOFQKHVNt95Yvy3apUgkdrVXL0mmTj_BkOA6V72nWw6JeX09szvvhLJHU2-Vhsw0Ik7K0XmoT4Ksk6MTKRPiqK4E6kDwNZs9lJZAWbKQJG5BhGUPtmTqfROWL8qjelvVgsIv3G_cU2RnagY387nj-tO3qFkoqqpQ8WkeC1hw_v7MnBrwQRrt0PMGIItkFFl4BFY4n00tzAIRcGk9SF4xD_gkkLowZXGtJflSrRHuTE14U6LRjja4",
       "category": "수납",
       "rocket": true,
       "source": "검색",
       "rank": null,
-      "url": "https://link.coupang.com/a/h414rJydi0",
-      "priceChange": 120.0,
-      "previousPrice": 28750.0,
-      "previousDate": "2026-10-22",
-      "optionKey": "94855501882",
+      "url": "https://link.coupang.com/a/jpwOKLRRKK",
+      "priceChange": 0.0,
+      "previousPrice": 11680.0,
+      "previousDate": "2026-12-11",
+      "optionKey": "92229823300",
       "reviewReason": null,
-      "observedAt": "2026-10-23T18:01:06+09:00",
+      "observedAt": "2026-12-12T10:55:00+09:00",
       "stale": false,
       "priceHistory": [
         {
-          "date": "2026-10-18",
-          "price": 28750.0
+          "date": "2026-11-19",
+          "price": 12480.0
         },
         {
-          "date": "2026-10-19",
-          "price": 28750.0
+          "date": "2026-11-20",
+          "price": 12480.0
         },
         {
-          "date": "2026-10-20",
-          "price": 28750.0
+          "date": "2026-11-21",
+          "price": 12480.0
         },
         {
-          "date": "2026-10-21",
-          "price": 28750.0
+          "date": "2026-11-22",
+          "price": 12480.0
         },
         {
-          "date": "2026-10-22",
-          "price": 28750.0
+          "date": "2026-11-23",
+          "price": 12480.0
         },
         {
-          "date": "2026-10-23",
-          "price": 28870.0
+          "date": "2026-11-24",
+          "price": 12480.0
+        },
+        {
+          "date": "2026-11-25",
+          "price": 12480.0
+        },
+        {
+          "date": "2026-11-26",
+          "price": 12480.0
+        },
+        {
+          "date": "2026-11-27",
+          "price": 12480.0
+        },
+        {
+          "date": "2026-11-28",
+          "price": 12480.0
+        },
+        {
+          "date": "2026-11-29",
+          "price": 12480.0
+        },
+        {
+          "date": "2026-11-30",
+          "price": 12480.0
+        },
+        {
+          "date": "2026-12-01",
+          "price": 11850.0
+        },
+        {
+          "date": "2026-12-02",
+          "price": 11850.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 12480.0
+        },
+        {
+          "date": "2026-12-04",
+          "price": 12480.0
+        },
+        {
+          "date": "2026-12-05",
+          "price": 12480.0
+        },
+        {
+          "date": "2026-12-06",
+          "price": 12480.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 12480.0
+        },
+        {
+          "date": "2026-12-08",
+          "price": 12480.0
+        },
+        {
+          "date": "2026-12-09",
+          "price": 12480.0
+        },
+        {
+          "date": "2026-12-10",
+          "price": 11680.0
+        },
+        {
+          "date": "2026-12-11",
+          "price": 11680.0
+        },
+        {
+          "date": "2026-12-12",
+          "price": 11680.0
         }
       ],
-      "observationDays": 6,
-      "observedLow": 28750.0,
+      "observationDays": 24,
+      "observedLow": 11680.0,
+      "atObservedLow": true,
+      "rankChange": null,
+      "recommendReasons": [
+        "관측 24일 중 최저가와 같음"
+      ],
+      "recommendScore": 20,
+      "catalogNumber": "005"
+    },
+    {
+      "id": "7984432231",
+      "name": "폴딩박스 리빙박스 폴딩 박스 접이식수납박스, 흰색, 3개",
+      "price": 18800,
+      "image": "https://ads-partners.coupang.com/image1/p47Q3hzFCuaNB-hwp7hfcDq4mKwxKaGCtcyyZQVPK3D9edzvZKpX8W8a-DOR6u6NyH0rOGUCdA_wTkieLsClB2LV-CnLimRjrr6CrNGja-HAKv4CBLd-d12K6V0TUzES5xjyZxDHvRyFF0AxusAzw4VICh4oFcMRXJTuqEj4JNUiWR5AXsPahzH5cnb_Us6mUKPOK0OwHXXr1Tmr__SJ85BVTKE_NcaCOq45lu3XX0rxU-XxmPY1YPZTUBAADdNxK5_sznb0pXvyG3My5rYLtPAVWyoTAWEG8_CJaHLQYQpanUD8ChH8dXDa0Xp4AjIXy4674rmEA1aza71EuAltMSF-8f3c678wGtqNgUX6n7Lctzd6tQAl9K8e4lu40rkLMTA9NJeY51_PR5brr_HTAllh5PjsbfskCwf78CcdAlLs7h2Avz50lAKaJG9ZgOI2RIFIY0_X3LXhdSatyOlOihH1CuK4fe0ezRc8TLNo_Mz_w5AsZgH6xUZ51Rsf7Nh96HE3AJ-997mdSjtyg3CeHJVCY3FSkvbG",
+      "category": "수납",
+      "rocket": true,
+      "source": "검색",
+      "rank": null,
+      "url": "https://link.coupang.com/a/jpwOKQ51dA",
+      "priceChange": 0.0,
+      "previousPrice": 18800.0,
+      "previousDate": "2026-12-11",
+      "optionKey": "96071155770",
+      "reviewReason": null,
+      "observedAt": "2026-12-12T10:55:00+09:00",
+      "stale": false,
+      "priceHistory": [
+        {
+          "date": "2026-12-08",
+          "price": 18800.0
+        },
+        {
+          "date": "2026-12-09",
+          "price": 18800.0
+        },
+        {
+          "date": "2026-12-10",
+          "price": 18800.0
+        },
+        {
+          "date": "2026-12-11",
+          "price": 18800.0
+        },
+        {
+          "date": "2026-12-12",
+          "price": 18800.0
+        }
+      ],
+      "observationDays": 5,
+      "observedLow": 18800.0,
+      "atObservedLow": true,
+      "rankChange": null,
+      "recommendReasons": [
+        "관측 5일 중 최저가와 같음"
+      ],
+      "recommendScore": 20,
+      "catalogNumber": "003"
+    },
+    {
+      "id": "9393602252",
+      "name": "데일리블룸 주방 팬트리 수납함, 화이트, 5개",
+      "price": 29370,
+      "image": "https://ads-partners.coupang.com/image1/MUjN-p07hT8JPHeaMdW0g5BkG7-TRsT7RmtM_6Lx-W1TgtVDg7S4kqFJuy-HyqQadmcWgDCj8RzcdLp4Em-3wFXDXxNax8Hs8Y0wsrtAsxq7lYh3h7TmWHLsA3GlVUjMXpxH2YofJlHv3ov2lIFzyuaDatprd_bJcsou8of2inO_yHodO-iNegWP726nJkhg5iviXVsygif5_MV7DJIaakwAeB2KnNY1R1K0QEI8MVcdIG9Yf1W4s4s-34pJ76sisW7H9otykkNTyHElr7pmPbK2mcez13brXRQLqea_GUQWNgs905NAwIGbzawyEkWhq0TpN5nPmq9GeiD9ZcPwxxxekcvX2rkHtk69uoeXp3WEP9kK6xUx2ojSF7lta2H3n3E5vfZAGwqTLFDs9_kpSglTftOwwuzfMKJ0uY15rlvaYb0AFKoUBED3bLPMbei7Fzt3F3MLmKJyOTiJFiAsAR8nRs4nIbpm8xkmjw9od3T3pf-aPgO3YcU6LQNDRb5dShsWNKdcAcg=",
+      "category": "수납",
+      "rocket": true,
+      "source": "검색",
+      "rank": null,
+      "url": "https://link.coupang.com/a/jpwOKXjVee",
+      "priceChange": 0.0,
+      "previousPrice": 29370.0,
+      "previousDate": "2026-12-11",
+      "optionKey": "94855501882",
+      "reviewReason": null,
+      "observedAt": "2026-12-12T10:55:00+09:00",
+      "stale": false,
+      "priceHistory": [
+        {
+          "date": "2026-11-19",
+          "price": 29370.0
+        },
+        {
+          "date": "2026-11-20",
+          "price": 29370.0
+        },
+        {
+          "date": "2026-11-21",
+          "price": 29370.0
+        },
+        {
+          "date": "2026-11-22",
+          "price": 29370.0
+        },
+        {
+          "date": "2026-11-23",
+          "price": 29370.0
+        },
+        {
+          "date": "2026-11-24",
+          "price": 29370.0
+        },
+        {
+          "date": "2026-11-25",
+          "price": 29370.0
+        },
+        {
+          "date": "2026-11-26",
+          "price": 29370.0
+        },
+        {
+          "date": "2026-11-27",
+          "price": 29370.0
+        },
+        {
+          "date": "2026-11-28",
+          "price": 29370.0
+        },
+        {
+          "date": "2026-11-29",
+          "price": 29370.0
+        },
+        {
+          "date": "2026-11-30",
+          "price": 29370.0
+        },
+        {
+          "date": "2026-12-01",
+          "price": 29370.0
+        },
+        {
+          "date": "2026-12-02",
+          "price": 29370.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 28870.0
+        },
+        {
+          "date": "2026-12-05",
+          "price": 28870.0
+        },
+        {
+          "date": "2026-12-06",
+          "price": 28870.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 29370.0
+        },
+        {
+          "date": "2026-12-08",
+          "price": 29370.0
+        },
+        {
+          "date": "2026-12-09",
+          "price": 29370.0
+        },
+        {
+          "date": "2026-12-10",
+          "price": 29370.0
+        },
+        {
+          "date": "2026-12-11",
+          "price": 29370.0
+        },
+        {
+          "date": "2026-12-12",
+          "price": 29370.0
+        }
+      ],
+      "observationDays": 23,
+      "observedLow": 28870.0,
       "atObservedLow": false,
       "rankChange": null,
       "recommendReasons": [],
@@ -159,1255 +406,2203 @@
       "catalogNumber": "001"
     },
     {
-      "id": "7984432231",
-      "name": "폴딩박스 리빙박스 폴딩 박스 접이식수납박스, 흰색, 3개",
-      "price": 18800,
-      "image": "https://ads-partners.coupang.com/image1/ygTKQMplFSGptW0nymRSsIIjEVANC3sbQz_xnks8QHKOKqnCYK6kwpWYjTH03IfuqWEVpH2QbgiMKq4VyRyUWxZ3BLHchilhqVfVOK9AjePyy3K3P99ssnmINw5S8siZrUgOtQFQWUjR5KyjqXQ8khkMxpprl4gzE4PgcQ8E5m5cfxD-FKCWYLEk2-2tc4B7QFFVcvxLW0a31e30nRD45wM14dtahvWdmr_mzdy5G4g30YZki-KMEqxsBSihPhQIBmoM581MCb7gjNrYHf0NXb9Nx6K_IbjLn64wQ1HP1gRuHUbxLfnl4SRK_gZQ_7SojdNmxnu7dej4nEoIn14eBufsQdlVf0J_EwCpUFEpc-mZrfiLwQh6Ruo8NWFdo94Hpx2R1j8w8agkEhbhfu3OJpJgIOP431BDQ4294D1K0vlQQf2mErtZD2mO8FqHe97qBcqLBp4KxfPWiKMw71-jLPb75EsZpZW0uSr7Y8-Jmvouyxx_Dir5QiPx0PLoWRrexf4meaYHR--SXLfNYCfSmVIKafTLU68=",
-      "category": "수납",
-      "rocket": true,
-      "source": "검색",
-      "rank": null,
-      "url": "https://link.coupang.com/a/h414rNRIHc",
-      "priceChange": 0.0,
-      "previousPrice": 18800.0,
-      "previousDate": "2026-10-22",
-      "optionKey": "95985057840",
-      "reviewReason": null,
-      "observedAt": "2026-10-23T18:01:06+09:00",
-      "stale": false,
-      "priceHistory": [
-        {
-          "date": "2026-10-18",
-          "price": 18800.0
-        },
-        {
-          "date": "2026-10-19",
-          "price": 18800.0
-        },
-        {
-          "date": "2026-10-20",
-          "price": 18800.0
-        },
-        {
-          "date": "2026-10-21",
-          "price": 18800.0
-        },
-        {
-          "date": "2026-10-22",
-          "price": 18800.0
-        },
-        {
-          "date": "2026-10-23",
-          "price": 18800.0
-        }
-      ],
-      "observationDays": 6,
-      "observedLow": 18800.0,
-      "atObservedLow": true,
-      "rankChange": null,
-      "recommendReasons": [
-        "관측 6일 중 최저가와 같음"
-      ],
-      "recommendScore": 20,
-      "catalogNumber": "003"
-    },
-    {
-      "id": "8879833990",
-      "name": "데일리블룸 주방 펜트리 수납 리빙박스 정리함, 투명, 4개",
-      "price": 31830,
-      "image": "https://ads-partners.coupang.com/image1/H0yEOo0eH9uIbsFMH9sRgTSvPEmq0TJakOLb3kV40k4g0b6Qw5IPxVSn1C-CIGqP1Xr5Pp9VBLQIp5i-iDlWxIUb5AvfXZPm6bfJa3LH7hTJtdMqGoEvJ0pzq8xx08rY4Otsrp9IEzi4hcLlO_Ap0xDEobdfQLzHNnU4zMIwti8GFHIy9q0es1VFNjEcd0zShMsjPqmuewXOXJ7YRTOxgOrVFU0E206A4f9RKy4jca2Cuegn3gLo2wcBvntRiYpQrTc7JdYN7mJHTfWhN6H3gowe5mOjQfbIkMTL0EVoLdXeiSd7y8yQbd6g5KrVFt3h0iB4xVTqs93lS8k_QXJpkSP7qCpRVk-xky-V-lNfU-gob0ud5I8Ng2u18rza-NZB5fYWC8GhHLyTIyTY3CmvD0kbBSR65O098nKUzblOGzvhqUl3V-McQ4z4b69gH4UzsNPvM7HwPBH5Rdo1FtWSSLrRtEQRCPaR4Q3_hzc-Vemzjt7wuoWxsep4czR7iJe3uVAfDdUfFo9E",
-      "category": "수납",
-      "rocket": true,
-      "source": "검색",
-      "rank": null,
-      "url": "https://link.coupang.com/a/h414rTT0oe",
-      "priceChange": 1470.0,
-      "previousPrice": 30360.0,
-      "previousDate": "2026-10-22",
-      "optionKey": "93216824300",
-      "reviewReason": null,
-      "observedAt": "2026-10-23T18:01:06+09:00",
-      "stale": false,
-      "priceHistory": [
-        {
-          "date": "2026-10-18",
-          "price": 30360.0
-        },
-        {
-          "date": "2026-10-19",
-          "price": 30360.0
-        },
-        {
-          "date": "2026-10-20",
-          "price": 30360.0
-        },
-        {
-          "date": "2026-10-21",
-          "price": 30360.0
-        },
-        {
-          "date": "2026-10-22",
-          "price": 30360.0
-        },
-        {
-          "date": "2026-10-23",
-          "price": 31830.0
-        }
-      ],
-      "observationDays": 6,
-      "observedLow": 30360.0,
-      "atObservedLow": false,
-      "rankChange": null,
-      "recommendReasons": [],
-      "recommendScore": 0,
-      "catalogNumber": "030"
-    },
-    {
       "id": "9726151373",
-      "name": "까사마루 길이 조절 다용도 팬트리 정리함, 화이트, 4개",
-      "price": 23800,
-      "image": "https://ads-partners.coupang.com/image1/xZSbZMMIxVfCnsINxVDDno9jlQrZa6uf7xeaZ71A2iwJCRUw6mdtUC-e0i4mTXGGQpn_Fevqco8AnSCE0JAjsz72FCmm2AqMBS1Cl9-lIbTc3PmfQ_YbIXWlrMD6Y4bEasqoQ-W52d9LFNCqxZU-9H3VixMuSRdYKyXW7JjWy1SkON9iRpfIvEldmAcPxIeKt0-jr6yWxzn8KAkr4-QdkQPVxPdqbS8X9U0lTinRKhM0ry1nkMtbWGj816tVcOnCoezZEzCAv63fWHmvCDjZMuh125wqoNEGrv5E_-MNJayHt79m4e6imIQo3bf3Z65TaibRytBfcPHKSSFa6Ot9ZTLNCWJjOQxexcAn71flmswJ-_QxiWi96B2Nn_-7LOTFNnKuMKOdh4GHeY99Hbs9OvgTfUvL99erpSRbXCl8TmkbOW3LVjJkrkJn5yRrmCWgJHdikmHEb4Gwe5hS4ENp4LP907zImWIvoAASiQAoihC2hc7eHH50ZiNK9NW_iPK9K9bKTWHO",
+      "name": "까사마루 길이 조절 다용도 팬트리 정리함, 화이트, 2개",
+      "price": 12500,
+      "image": "https://ads-partners.coupang.com/image1/mAOuZOGk1vR3YdKdmKksDpSTKZoXvzSuG0wYmOCAu20zNmxip6xg0R3btvuEYLy8kY3nT8PHFni4e65vrSbSm05jWzlv9MdoZOFUsGVloGpR9wihowjuqkW9by-1arbqQnYPr2mAOp4wju6Xa7E4zUmvj2fGVtrKD-Bg4LQAeoZVBV2SISpvCFGTz_4H4kFB_PjC4nZ08mDXUyx7ApwVrZp0FzGpbRS_Yijqp4tzeYHTl7k8j4DAmvA91VTwLsdsiIAD6ThBUUzVfjddmzq5f92BtQ3lf_b_nQq2cM0f7GNgb-Uet1AJv3pGinxWuau1UuKXmjwENvmYE2GOvNyr_f5gbLShE52P-m6CPp2G9WdG-zAxogv2GUOjWJ2FUNvVPaw20vllMBBUTEI1ZGoGSQ6Vhp5FJQm2Dbex95SHK9EIh9L7Wf4Q__mJD0LSv2Gm382yXTzVOrj7Lqei-BP20T-2DYNb98YtdgDX9KQOYiSCG0xLj-O5s3QCA2M9_Q_8Lx-b_xFBlw==",
       "category": "수납",
       "rocket": true,
       "source": "검색",
       "rank": null,
-      "url": "https://link.coupang.com/a/h414rYAXcq",
-      "priceChange": null,
-      "previousPrice": null,
-      "previousDate": null,
-      "optionKey": "96035683989",
+      "url": "https://link.coupang.com/a/jpwOK4SZs4",
+      "priceChange": 0.0,
+      "previousPrice": 12500.0,
+      "previousDate": "2026-12-07",
+      "optionKey": "96030751251",
       "reviewReason": null,
-      "observedAt": "2026-10-23T18:01:06+09:00",
+      "observedAt": "2026-12-12T10:55:00+09:00",
       "stale": false,
       "priceHistory": [
         {
-          "date": "2026-10-23",
-          "price": 23800.0
+          "date": "2026-11-22",
+          "price": 13900.0
+        },
+        {
+          "date": "2026-11-27",
+          "price": 12900.0
+        },
+        {
+          "date": "2026-11-29",
+          "price": 12900.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 12500.0
+        },
+        {
+          "date": "2026-12-12",
+          "price": 12500.0
         }
       ],
-      "observationDays": 1,
-      "observedLow": null,
-      "atObservedLow": false,
+      "observationDays": 5,
+      "observedLow": 12500.0,
+      "atObservedLow": true,
       "rankChange": null,
-      "recommendReasons": [],
-      "recommendScore": 0,
+      "recommendReasons": [
+        "관측 5일 중 최저가와 같음"
+      ],
+      "recommendScore": 20,
       "catalogNumber": "103"
-    },
-    {
-      "id": "9659843166",
-      "name": "하루꿈 빈틈없는 길이조절 팬트리 수납 정리함 투명 수납함 다용도 공간활용 정리함",
-      "price": 19800,
-      "image": "https://ads-partners.coupang.com/image1/ahG9iMzk1lm8pYEIapS0zLrObDda_pVHyJRkb5wm2ywyKPC4Y07pjZM92Kf2ZMN3m2vLfBTRdzPcavIWcvwEsUYxPbfbqSf7htpvihpskXw5rxT942MoiosEQlah1HlzBfaq2bNT43AftnbkRox8E_sOwx-M5uNe4nEg8syILaKVALvXPOtJiCK7-8y9whDFUrozKjJ-Phd_HeIgWc792NSrBCVfQ6aL_92EZMLX_id1dYd36DKy05PuzPgR86nDDfAuHQvSw4Khc41TgR_AdwUaT1umjgN6AimEy4ZZmh4r5cDWG1GmdM8OltJ08Npqc3ibcbQLtU6CpVXgxT7Y_OHV5Kqpk0izZU4YT0LD4p8d3qsabJjnFfRAEucVryWlFDKRPapc7AhK-37iF0T16uabOEFBcxlDehifXvmDE_CNMsrGcS9QmgN57bj0YRgzoElgimRsJdYp-coEAQeZw4FGqY8_Sjt9ioi0xwkPtcfrWBSQDT8HeluUFh9psweu4MMMkqB8Yhmq63KPlkRIi2v1ess7lCAEO4UlXNI9xeUI",
-      "category": "수납",
-      "rocket": true,
-      "source": "검색",
-      "rank": null,
-      "url": "https://link.coupang.com/a/h414r2CRsy",
-      "priceChange": 0.0,
-      "previousPrice": 19800.0,
-      "previousDate": "2026-10-22",
-      "optionKey": "95907627053",
-      "reviewReason": null,
-      "observedAt": "2026-10-23T18:01:06+09:00",
-      "stale": false,
-      "priceHistory": [
-        {
-          "date": "2026-10-22",
-          "price": 19800.0
-        },
-        {
-          "date": "2026-10-23",
-          "price": 19800.0
-        }
-      ],
-      "observationDays": 2,
-      "observedLow": 19800.0,
-      "atObservedLow": true,
-      "rankChange": null,
-      "recommendReasons": [
-        "관측 2일 중 최저가와 같음"
-      ],
-      "recommendScore": 20,
-      "catalogNumber": "088"
-    },
-    {
-      "id": "8691189421",
-      "name": "코멧 국내생산 심플한 팬트리 정리함",
-      "price": 12480,
-      "image": "https://ads-partners.coupang.com/image1/xNKlJGEQOnE-A8dlxLjJXEA-aNbFKm9x0Xj-3s84kGQvK3mgHmEt4P5ssHPQpnI9kSzhbMtkdeOfUq3ZMBDWlAjYGoL9BBW5gyrUbr53eMSZjq7gGrSf3RXBVuPZkS2N929iHO7x53BF3mYIuAcEgR4zMnOhUgm25gEbaAjPjWNZM6DeS-nu1oam43zB2lBdGv_IpbCRk6gR5XfgjgPEdcKKgSamH4IXDLWy0KJVlaxRWQG8ji20FqRXLvjdTr4puJDwJ0f24yVGCaLyAOkQl7dAIsvHbw8lwlJANeHMHNp_0-CgXvxNxO3WQirWljqFhRQjWPsRFeGUmc37roiGRn2CLKBt2bfWEOFlBxLtQh-lwkZX7a9uMzx8k29XqZ_fRPK07bsyfqwRHKbCNkBXL1lmLakKHOG1qUtuG7dPWsyMNxcjdMnmB0DUDTDy1bdheG3wG3rz4rNQt2JOfLhdstEd47z960zoHC3UMbTMr-AXYOMCLN8z9Nhf0PRkVI-mkJWCNnJCmlx-y86aelecjcA64_w=",
-      "category": "수납",
-      "rocket": true,
-      "source": "검색",
-      "rank": null,
-      "url": "https://link.coupang.com/a/h414sGrpDg",
-      "priceChange": 0.0,
-      "previousPrice": 12480.0,
-      "previousDate": "2026-10-22",
-      "optionKey": "92229823300",
-      "reviewReason": null,
-      "observedAt": "2026-10-23T18:01:06+09:00",
-      "stale": false,
-      "priceHistory": [
-        {
-          "date": "2026-10-17",
-          "price": 12480.0
-        },
-        {
-          "date": "2026-10-18",
-          "price": 12480.0
-        },
-        {
-          "date": "2026-10-19",
-          "price": 12480.0
-        },
-        {
-          "date": "2026-10-20",
-          "price": 12480.0
-        },
-        {
-          "date": "2026-10-21",
-          "price": 12480.0
-        },
-        {
-          "date": "2026-10-22",
-          "price": 12480.0
-        },
-        {
-          "date": "2026-10-23",
-          "price": 12480.0
-        }
-      ],
-      "observationDays": 7,
-      "observedLow": 12480.0,
-      "atObservedLow": true,
-      "rankChange": null,
-      "recommendReasons": [
-        "관측 7일 중 최저가와 같음"
-      ],
-      "recommendScore": 20,
-      "catalogNumber": "005"
-    },
-    {
-      "id": "9488413161",
-      "name": "길이조절 팬트리 수납 정리함 탕비실 라면정리",
-      "price": 38010,
-      "image": "https://ads-partners.coupang.com/image1/QG-wdnKN-0p8hrXdQGcJ7zxp3a0dEkE0h9KPCjdBCf6ir9nyyn9esrYrz5fUDBUdzZCj2GSHR-NWC0fvI_uCGtZWePuwyL45CpjT1aGZcDOQajjlhYQ3WTyiBhMeDhSCtQeoeHrhyeXgwF3YFHwsIosyluUZ_qt39stKEcKX0xhC700gSnsfZyoKYy7wgwfYXL1-MGo7CBAbWjDJ34xOTXFKzN4xFvx9Fahk4ldnVNzoZsvKG9i4btvYetPd5Su1K60GSIHh-bNvFRPNDwiPnd_o1YxHXzswMseYr5FmRd8ieiL5LE1_mp1cBp86ZCVOUlFgpUty-DzlxU7O88J3HO13pg8AsRw-5s5xGClWHrvn_f8fOQTXjOJ-GlWkprh8Xyu_5OLXvKzJyIBpi9sNEFuAn4pdP_WclmN3Ac6EPBgsLlcskdYXlEFQ6NPA5xfmPMJV5hb0U_aj85kX0Wfjybpn-ezMZ7t2NzAXOETq--eIr9pQGQgQBIIogZI0FCB3rrf_iM8tCnmpq5ECxtxmxR7M-7MN2cMoxtpYXv4Hl0ebG4Q=",
-      "category": "수납",
-      "rocket": false,
-      "source": "검색",
-      "rank": null,
-      "url": "https://link.coupang.com/a/h414sLrDZQ",
-      "priceChange": 0.0,
-      "previousPrice": 38010.0,
-      "previousDate": "2026-10-22",
-      "optionKey": "95189722187",
-      "reviewReason": null,
-      "observedAt": "2026-10-23T18:01:06+09:00",
-      "stale": false,
-      "priceHistory": [
-        {
-          "date": "2026-10-17",
-          "price": 38010.0
-        },
-        {
-          "date": "2026-10-18",
-          "price": 38010.0
-        },
-        {
-          "date": "2026-10-19",
-          "price": 38010.0
-        },
-        {
-          "date": "2026-10-20",
-          "price": 38010.0
-        },
-        {
-          "date": "2026-10-21",
-          "price": 38010.0
-        },
-        {
-          "date": "2026-10-22",
-          "price": 38010.0
-        },
-        {
-          "date": "2026-10-23",
-          "price": 38010.0
-        }
-      ],
-      "observationDays": 7,
-      "observedLow": 38010.0,
-      "atObservedLow": true,
-      "rankChange": null,
-      "recommendReasons": [
-        "관측 7일 중 최저가와 같음"
-      ],
-      "recommendScore": 20,
-      "catalogNumber": "004"
     },
     {
       "id": "7252359878",
       "name": "코멧 홈 심플한 리빙박스 팬트리 정리함 L",
       "price": 13890,
-      "image": "https://ads-partners.coupang.com/image1/6PeTPP9dEfOSBBe26E4NpLN0jA1nHHUGEg0W9RJLCRPkyBHUu1ZwLc1bLWns0SBCNFpDClJHaTn0P9LTihYosEzv8Sgrlmtco8TtdoIb8meTh_b2EWB3r8Z2xuW1AXdPcMejysX7PUOS2vKoxWSz7jMBr80LpGgeR2K88tIj1SGfN2C4ZlDSBAl87MBCD6--6TkKFMnEKDuE-Sy2BbBOERsgflzWjp9DA6Bb2NiAmWZoJHl9nIMnNyhnAN1fVGr96RqpLKWmYX9Z6KsyIj0fpfmlDpQHU0n0zumtPkC78d5A6ZJxajrslF0pNqg4KsyA1cbMQyyal5bfaOUWRm4VcV_RsS9ks9xPpUGLaoWUAn961nAA_bLr96w0e8-gSNWbQNZH2V7k_VzwO4eXuKXeAbnbGgJtd6HzxKbo4AUfb7oUE7SP48BWkjXz-Ni2D2WH0eDyOoZHoHe4m_w20OfpcFlMGecuMvzDGj2RXwwYab87yQzu2UiO86I1FXwcfzw5KATnSxIJv2Prd6EH3VWcJlEpMQ==",
+      "image": "https://ads-partners.coupang.com/image1/5DWMbmQqB_Y3g9Kj5FRjNQhInaJNomphyrSzv8yPea2z9Tnmh20bjOWw6wYfM_QbxTxp6aiRYF8hWVYvm4qxbM6iIxhqG5CPtJkLWpmN6jnQUQ3jRUuZvKrMBWkQujqXdMIn7kg1gUV4bq2V57Xa4IoBuw3SLh-XUpiTWkAxY6hyZIhsXYXTtmn8vX4-ZBsW-oWM5-3-m8BPHX-pNqcC-E_1hpBf-3nW3lertyppiGe39BZPteLjlGI_xLdODxI3fcAifTxpadnL6nn0ECgbfV1U0LH-pm1HyO2YROfgaTALM8DMZU_ih0pbNr1doRPHJMcS8pDeZojdeALX8a8KXfDiKixDdmhZ-M3jswCiFdR7C1HYMNMiOaKoBr-Qjlzh1Wk42MLQ9FszLIceeyduWRS-_0reT5pkWytwR5vue81Bk7tTMrHLUpgQNcZAmfFTOCm1v2BmmklBiCMCbkTE5GQtR8caYIXZI4rIopwwgesUNUxKsw9f7t4TWwAeHWf_4z075mKg9Goc_NF53eQNM3RfqwLK",
       "category": "수납",
       "rocket": true,
       "source": "검색",
       "rank": null,
-      "url": "https://link.coupang.com/a/h414sRNmPQ",
+      "url": "https://link.coupang.com/a/jpwOK9xWFM",
       "priceChange": 0.0,
       "previousPrice": 13890.0,
-      "previousDate": "2026-10-22",
+      "previousDate": "2026-12-11",
       "optionKey": "85591775347",
       "reviewReason": null,
-      "observedAt": "2026-10-23T18:01:06+09:00",
+      "observedAt": "2026-12-12T10:55:00+09:00",
       "stale": false,
       "priceHistory": [
         {
-          "date": "2026-10-17",
+          "date": "2026-11-19",
           "price": 13890.0
         },
         {
-          "date": "2026-10-18",
+          "date": "2026-11-20",
           "price": 13890.0
         },
         {
-          "date": "2026-10-19",
+          "date": "2026-11-21",
           "price": 13890.0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-11-22",
           "price": 13890.0
         },
         {
-          "date": "2026-10-21",
+          "date": "2026-11-23",
           "price": 13890.0
         },
         {
-          "date": "2026-10-22",
+          "date": "2026-11-24",
           "price": 13890.0
         },
         {
-          "date": "2026-10-23",
+          "date": "2026-11-25",
+          "price": 13890.0
+        },
+        {
+          "date": "2026-11-26",
+          "price": 13890.0
+        },
+        {
+          "date": "2026-11-27",
+          "price": 13890.0
+        },
+        {
+          "date": "2026-11-28",
+          "price": 13890.0
+        },
+        {
+          "date": "2026-11-29",
+          "price": 13890.0
+        },
+        {
+          "date": "2026-11-30",
+          "price": 13890.0
+        },
+        {
+          "date": "2026-12-01",
+          "price": 13890.0
+        },
+        {
+          "date": "2026-12-02",
+          "price": 13890.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 13890.0
+        },
+        {
+          "date": "2026-12-04",
+          "price": 13890.0
+        },
+        {
+          "date": "2026-12-05",
+          "price": 13890.0
+        },
+        {
+          "date": "2026-12-06",
+          "price": 13890.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 13890.0
+        },
+        {
+          "date": "2026-12-08",
+          "price": 13890.0
+        },
+        {
+          "date": "2026-12-09",
+          "price": 13890.0
+        },
+        {
+          "date": "2026-12-10",
+          "price": 13890.0
+        },
+        {
+          "date": "2026-12-11",
+          "price": 13890.0
+        },
+        {
+          "date": "2026-12-12",
           "price": 13890.0
         }
       ],
-      "observationDays": 7,
+      "observationDays": 24,
       "observedLow": 13890.0,
       "atObservedLow": true,
       "rankChange": null,
       "recommendReasons": [
-        "관측 7일 중 최저가와 같음"
+        "관측 24일 중 최저가와 같음"
       ],
       "recommendScore": 20,
       "catalogNumber": "006"
     },
     {
+      "id": "9488413161",
+      "name": "길이조절 팬트리 수납 정리함 탕비실 라면정리",
+      "price": 42590,
+      "image": "https://ads-partners.coupang.com/image1/M9OYoYDxLiDywVlNM7deCgKaTYFDvJton1J36OPSf9WRFzLmWWqTQMFMGIbRWwnt2Dk1s1KzQdBMVtUC_Lkgao3o6T_uE4KlSUmIszkgVf22ytOGYd608MlS-d2s9M8yjsBJ91vMR1jG6QjOH1nItxqwk4yDGIiKk1TYwR_GSWLspIan18JefSSzN0lnJ8NJv9EYzyoHJ4xZDVKvOTBMC19oZIRXmH4qm3aFYQdy68oGvrPehU6iTsrk6hV5qTqc-KNYfG_JUtNhP6RaklB3P470zPoBcBbcv6hWrWc2_s4ZuA6nrlcs1f1hqPksUmFD7U0mcXyacOLWVpT77JRDvzeDty5s3OaUACNphGauDBempudQkFEStHGMAS_sPp3xMeeHs2decgktuHqgaanZbx8FdkHCPUZ11vW48QfA0_1-vnEd5df4QUkVUqM0GRrMEE6VKFTYZ2iKUWUKRfi0ANL3cuje8iPImvOZCGLekKWZ6Ssr-JBHbpN3PT8RUs-dM8CK6A5nexqhqs4i-25LAGDYA1mceJpLPg2sYAy637S6Yzw=",
+      "category": "수납",
+      "rocket": false,
+      "source": "검색",
+      "rank": null,
+      "url": "https://link.coupang.com/a/jpwOMCgdaK",
+      "priceChange": 0.0,
+      "previousPrice": 42590.0,
+      "previousDate": "2026-12-11",
+      "optionKey": "95189722187",
+      "reviewReason": null,
+      "observedAt": "2026-12-12T10:55:00+09:00",
+      "stale": false,
+      "priceHistory": [
+        {
+          "date": "2026-11-19",
+          "price": 42590.0
+        },
+        {
+          "date": "2026-11-20",
+          "price": 42590.0
+        },
+        {
+          "date": "2026-11-21",
+          "price": 42590.0
+        },
+        {
+          "date": "2026-11-22",
+          "price": 42590.0
+        },
+        {
+          "date": "2026-11-23",
+          "price": 42590.0
+        },
+        {
+          "date": "2026-11-24",
+          "price": 42590.0
+        },
+        {
+          "date": "2026-11-25",
+          "price": 42590.0
+        },
+        {
+          "date": "2026-11-26",
+          "price": 42590.0
+        },
+        {
+          "date": "2026-11-27",
+          "price": 42590.0
+        },
+        {
+          "date": "2026-11-28",
+          "price": 42590.0
+        },
+        {
+          "date": "2026-11-29",
+          "price": 42590.0
+        },
+        {
+          "date": "2026-11-30",
+          "price": 42590.0
+        },
+        {
+          "date": "2026-12-01",
+          "price": 42590.0
+        },
+        {
+          "date": "2026-12-02",
+          "price": 42590.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 42590.0
+        },
+        {
+          "date": "2026-12-04",
+          "price": 42590.0
+        },
+        {
+          "date": "2026-12-05",
+          "price": 42590.0
+        },
+        {
+          "date": "2026-12-06",
+          "price": 42590.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 42590.0
+        },
+        {
+          "date": "2026-12-08",
+          "price": 42590.0
+        },
+        {
+          "date": "2026-12-09",
+          "price": 42590.0
+        },
+        {
+          "date": "2026-12-10",
+          "price": 42590.0
+        },
+        {
+          "date": "2026-12-11",
+          "price": 42590.0
+        },
+        {
+          "date": "2026-12-12",
+          "price": 42590.0
+        }
+      ],
+      "observationDays": 24,
+      "observedLow": 42590.0,
+      "atObservedLow": true,
+      "rankChange": null,
+      "recommendReasons": [
+        "관측 24일 중 최저가와 같음"
+      ],
+      "recommendScore": 20,
+      "catalogNumber": "004"
+    },
+    {
+      "id": "8518199550",
+      "name": "엠비코 국내산 다용도 팬트리 정리함",
+      "price": 8890,
+      "image": "https://ads-partners.coupang.com/image1/VNzBy9Cn6RsoDna0VOYmparxrPUfltMwhZxvFoTvWU4VihOenDbn91wdg-0DXa4Jk0KJ4sjUkv_XlH0G64jORjn_EwJcPAYVTaxO5x5Gy6S6jVsJwECkRwR9aLrdqWiOklikg4UCr0q3m0rQxQvHA7uzu53xs739IoUKN3gvJzRKJbOMmUjqT5_oJi-sd5_UBO5ZpNIWKQEre8AmvXLPFRR8h9PZvNOjAy-F1uyyuJy8nz_Lfi1fofnKIEoq9qwgA329RpBVT0CODBDx_6QrQHk-ylG5ZlY-Cfj6ZRDTD2FFaQlWrSEdJhQ_JygNo8lXFqPQUDAHWfNnr_e5VVXLKErHXBazfHMUw2e9FqnZ09rJmummrT6AUhVBU_dwbSYcInGWQTermIzH4NyIQPFYfsLUfjHaHNHULN16Ga3O8Xt4Eg5-gH9EjKKJHFBC_LCfvO-XDZ7q49JNh8lV0hLjB7DjSFqCfn1EMsM7mgkXkK944R6YKg80t9zNd2XFT69cdpXELEsFCr7zGxFJAzhNMw_iww==",
+      "category": "수납",
+      "rocket": true,
+      "source": "검색",
+      "rank": null,
+      "url": "https://link.coupang.com/a/jpwOMGCioC",
+      "priceChange": 0.0,
+      "previousPrice": 8890.0,
+      "previousDate": "2026-12-10",
+      "optionKey": "91671964457",
+      "reviewReason": null,
+      "observedAt": "2026-12-12T10:55:00+09:00",
+      "stale": false,
+      "priceHistory": [
+        {
+          "date": "2026-11-22",
+          "price": 8890.0
+        },
+        {
+          "date": "2026-11-23",
+          "price": 8890.0
+        },
+        {
+          "date": "2026-11-25",
+          "price": 8890.0
+        },
+        {
+          "date": "2026-11-26",
+          "price": 8890.0
+        },
+        {
+          "date": "2026-11-27",
+          "price": 8890.0
+        },
+        {
+          "date": "2026-11-29",
+          "price": 8890.0
+        },
+        {
+          "date": "2026-11-30",
+          "price": 8890.0
+        },
+        {
+          "date": "2026-12-04",
+          "price": 8890.0
+        },
+        {
+          "date": "2026-12-05",
+          "price": 8890.0
+        },
+        {
+          "date": "2026-12-06",
+          "price": 8890.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 8890.0
+        },
+        {
+          "date": "2026-12-08",
+          "price": 8890.0
+        },
+        {
+          "date": "2026-12-09",
+          "price": 8890.0
+        },
+        {
+          "date": "2026-12-10",
+          "price": 8890.0
+        },
+        {
+          "date": "2026-12-12",
+          "price": 8890.0
+        }
+      ],
+      "observationDays": 15,
+      "observedLow": 8890.0,
+      "atObservedLow": true,
+      "rankChange": null,
+      "recommendReasons": [
+        "관측 15일 중 최저가와 같음"
+      ],
+      "recommendScore": 20,
+      "catalogNumber": "032"
+    },
+    {
+      "id": "6870548106",
+      "name": "가규 국내생산 팬트리 정리함 리빙박스",
+      "price": 15400,
+      "image": "https://ads-partners.coupang.com/image1/9SaHqc1oc5Lt-2zG9fOCntml2b3sq8PEKih_64zmC3Nyg4hdbDjS66QcW_8wfkfB9JIKL2FaQlOnstrmCymzHLBVemcz2cMkIjuse3RWLyNm5rFCyB0KDD4cK8aHLXT4sNoX0hlKUliIlDLEupycWw9HePFKMXgCeGGbKLqicKai5HqP6cKPIvSYwyjiZNQ-YBLgXzeFHMOhgbduEVLGa_wLiEnKl2X85DZDPBuqgzAslop1wk1Np-RSoEDUttZJFx70UNkiPt5fnjIrDUhZraplUTyOfyt6RtyMhqRngGW0jsu3bFu0R0irc8mYkyyGrtTERnrMRJI0xCPzltciDAiTthB0kPNRneUoRjqTyC9O6xKn-z6pto5JW7CCH1u_syerEC3Uz4G--20iVJWUPGHJbNP-Mrz2GwJylvhnu8tISTADEmLpUr5y2dNjPOyhIk3rZK39KdyeqGNQVocY39wPrn3tqXkjbFs3HNkuItdmYxB4HRfiP4zlYcvS6ZE-ADLMp7UlGk48DMe9ODRGCAIx",
+      "category": "수납",
+      "rocket": true,
+      "source": "검색",
+      "rank": null,
+      "url": "https://link.coupang.com/a/jpwOMOsXLw",
+      "priceChange": 0.0,
+      "previousPrice": 15400.0,
+      "previousDate": "2026-12-11",
+      "optionKey": "83624795022",
+      "reviewReason": null,
+      "observedAt": "2026-12-12T10:55:00+09:00",
+      "stale": false,
+      "priceHistory": [
+        {
+          "date": "2026-11-19",
+          "price": 15400.0
+        },
+        {
+          "date": "2026-11-20",
+          "price": 15400.0
+        },
+        {
+          "date": "2026-11-21",
+          "price": 15400.0
+        },
+        {
+          "date": "2026-11-22",
+          "price": 15400.0
+        },
+        {
+          "date": "2026-11-23",
+          "price": 15400.0
+        },
+        {
+          "date": "2026-11-24",
+          "price": 15900.0
+        },
+        {
+          "date": "2026-11-25",
+          "price": 15900.0
+        },
+        {
+          "date": "2026-11-26",
+          "price": 15400.0
+        },
+        {
+          "date": "2026-11-27",
+          "price": 15400.0
+        },
+        {
+          "date": "2026-11-28",
+          "price": 15400.0
+        },
+        {
+          "date": "2026-11-29",
+          "price": 15400.0
+        },
+        {
+          "date": "2026-11-30",
+          "price": 15400.0
+        },
+        {
+          "date": "2026-12-01",
+          "price": 15400.0
+        },
+        {
+          "date": "2026-12-02",
+          "price": 15400.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 15400.0
+        },
+        {
+          "date": "2026-12-04",
+          "price": 15400.0
+        },
+        {
+          "date": "2026-12-05",
+          "price": 15400.0
+        },
+        {
+          "date": "2026-12-06",
+          "price": 15400.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 15400.0
+        },
+        {
+          "date": "2026-12-08",
+          "price": 15400.0
+        },
+        {
+          "date": "2026-12-09",
+          "price": 15400.0
+        },
+        {
+          "date": "2026-12-10",
+          "price": 15400.0
+        },
+        {
+          "date": "2026-12-11",
+          "price": 15400.0
+        },
+        {
+          "date": "2026-12-12",
+          "price": 15400.0
+        }
+      ],
+      "observationDays": 24,
+      "observedLow": 15400.0,
+      "atObservedLow": true,
+      "rankChange": null,
+      "recommendReasons": [
+        "관측 24일 중 최저가와 같음"
+      ],
+      "recommendScore": 20,
+      "catalogNumber": "007"
+    },
+    {
       "id": "169280610",
       "name": "코멧 깨끗한 천연펄프 2겹 키친타월 150매",
       "price": 6990.0,
-      "image": "https://img3c.coupangcdn.com/image/retail/images/77501536142093-e3d45edd-9f61-4817-9073-b527fca4280f.png",
+      "image": "https://image15.coupangcdn.com/image/retail/images/77501536142093-e3d45edd-9f61-4817-9073-b527fca4280f.png",
       "category": "주방",
       "rocket": true,
       "source": "카테고리 베스트",
       "rank": 1,
-      "url": "https://link.coupang.com/a/h414sVpry0",
+      "url": "https://link.coupang.com/a/jpwOMQ8I3M",
       "priceChange": 0.0,
       "previousPrice": 6990.0,
-      "previousDate": "2026-10-22",
+      "previousDate": "2026-12-11",
       "optionKey": "4220116848",
       "reviewReason": null,
-      "observedAt": "2026-10-23T18:01:06+09:00",
+      "observedAt": "2026-12-12T10:55:00+09:00",
       "stale": false,
       "priceHistory": [
         {
-          "date": "2026-10-17",
-          "price": 7040.0
-        },
-        {
-          "date": "2026-10-18",
-          "price": 7040.0
-        },
-        {
-          "date": "2026-10-19",
-          "price": 7040.0
-        },
-        {
-          "date": "2026-10-20",
+          "date": "2026-11-19",
           "price": 6990.0
         },
         {
-          "date": "2026-10-21",
+          "date": "2026-11-21",
           "price": 6990.0
         },
         {
-          "date": "2026-10-22",
+          "date": "2026-11-23",
           "price": 6990.0
         },
         {
-          "date": "2026-10-23",
+          "date": "2026-11-24",
+          "price": 6990.0
+        },
+        {
+          "date": "2026-11-25",
+          "price": 6990.0
+        },
+        {
+          "date": "2026-11-26",
+          "price": 6990.0
+        },
+        {
+          "date": "2026-11-27",
+          "price": 6990.0
+        },
+        {
+          "date": "2026-11-28",
+          "price": 6990.0
+        },
+        {
+          "date": "2026-11-29",
+          "price": 6990.0
+        },
+        {
+          "date": "2026-11-30",
+          "price": 6990.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 6990.0
+        },
+        {
+          "date": "2026-12-04",
+          "price": 6990.0
+        },
+        {
+          "date": "2026-12-05",
+          "price": 6990.0
+        },
+        {
+          "date": "2026-12-06",
+          "price": 6990.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 6990.0
+        },
+        {
+          "date": "2026-12-08",
+          "price": 6990.0
+        },
+        {
+          "date": "2026-12-10",
+          "price": 6990.0
+        },
+        {
+          "date": "2026-12-11",
+          "price": 6990.0
+        },
+        {
+          "date": "2026-12-12",
           "price": 6990.0
         }
       ],
-      "observationDays": 7,
+      "observationDays": 19,
       "observedLow": 6990.0,
       "atObservedLow": true,
       "rankChange": 0,
-      "previousRankDate": "2026-10-22",
+      "previousRankDate": "2026-12-11",
       "recommendReasons": [
-        "관측 7일 중 최저가와 같음"
+        "관측 19일 중 최저가와 같음"
       ],
       "recommendScore": 20,
-      "catalogNumber": "008",
-      "relatedPostUrl": "https://www.threads.com/@sallim.select/post/DeoT8k_E4ds"
+      "catalogNumber": "008"
     },
     {
-      "id": "8255612928",
-      "name": "코멧 손이 편한 위생장갑",
-      "price": 5280.0,
-      "image": "https://image13.coupangcdn.com/image/retail/images/526942403074766-9f48cebd-764c-49c0-b77a-76a38de541f2.jpg",
+      "id": "8194763460",
+      "name": "코멧 종이컵 185ml",
+      "price": 9990.0,
+      "image": "https://static.coupangcdn.com/image/retail/images/106545446780646-e6e0211c-4dd6-4fae-9f44-db0044ed1275.png",
       "category": "주방",
       "rocket": true,
       "source": "카테고리 베스트",
       "rank": 2,
-      "url": "https://link.coupang.com/a/h414sZlZm0",
-      "priceChange": 190.0,
-      "previousPrice": 5090.0,
-      "previousDate": "2026-10-22",
-      "optionKey": "90798555812",
+      "url": "https://link.coupang.com/a/jpwOMUKodo",
+      "priceChange": 0.0,
+      "previousPrice": 9990.0,
+      "previousDate": "2026-12-08",
+      "optionKey": "95970214257",
       "reviewReason": null,
-      "observedAt": "2026-10-23T18:01:06+09:00",
+      "observedAt": "2026-12-12T10:55:00+09:00",
       "stale": false,
       "priceHistory": [
         {
-          "date": "2026-10-17",
-          "price": 5190.0
+          "date": "2026-11-19",
+          "price": 9990.0
         },
         {
-          "date": "2026-10-18",
-          "price": 5190.0
+          "date": "2026-11-20",
+          "price": 9990.0
         },
         {
-          "date": "2026-10-19",
-          "price": 5190.0
+          "date": "2026-11-21",
+          "price": 9990.0
         },
         {
-          "date": "2026-10-20",
-          "price": 5190.0
+          "date": "2026-11-22",
+          "price": 9990.0
         },
         {
-          "date": "2026-10-21",
-          "price": 5090.0
+          "date": "2026-11-23",
+          "price": 9990.0
         },
         {
-          "date": "2026-10-22",
-          "price": 5090.0
+          "date": "2026-11-24",
+          "price": 9990.0
         },
         {
-          "date": "2026-10-23",
-          "price": 5280.0
+          "date": "2026-11-26",
+          "price": 9990.0
+        },
+        {
+          "date": "2026-11-27",
+          "price": 9990.0
+        },
+        {
+          "date": "2026-11-29",
+          "price": 9990.0
+        },
+        {
+          "date": "2026-11-30",
+          "price": 9990.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 9990.0
+        },
+        {
+          "date": "2026-12-04",
+          "price": 9990.0
+        },
+        {
+          "date": "2026-12-05",
+          "price": 9990.0
+        },
+        {
+          "date": "2026-12-06",
+          "price": 9990.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 9990.0
+        },
+        {
+          "date": "2026-12-08",
+          "price": 9990.0
+        },
+        {
+          "date": "2026-12-12",
+          "price": 9990.0
         }
       ],
-      "observationDays": 7,
-      "observedLow": 5090.0,
-      "atObservedLow": false,
-      "rankChange": 2,
-      "previousRankDate": "2026-10-22",
+      "observationDays": 17,
+      "observedLow": 9990.0,
+      "atObservedLow": true,
+      "rankChange": 0,
+      "previousRankDate": "2026-12-08",
       "recommendReasons": [
-        "카테고리 목록 2계단 상승"
+        "관측 17일 중 최저가와 같음"
       ],
-      "recommendScore": 6,
-      "catalogNumber": "010",
-      "relatedPostUrl": "https://www.threads.com/@sallim.select/post/De0t-IVk3VT"
+      "recommendScore": 20,
+      "catalogNumber": "072"
     },
     {
-      "id": "7134558328",
-      "name": "크리넥스 안심 3겹 키친타올",
-      "price": 6700.0,
-      "image": "https://img4a.coupangcdn.com/image/retail/images/212202820595125-a3283e0c-7c03-4898-b6ae-731fc724862a.png",
+      "id": "8724035718",
+      "name": "코멧 천연펄프 키친타올 롤형 2겹 130매",
+      "price": 3990.0,
+      "image": "https://image14.coupangcdn.com/image/retail/images/4653423856146-7b6d57f6-73ca-4816-8fbf-421dd8cfcdd8.jpg",
       "category": "주방",
       "rocket": true,
       "source": "카테고리 베스트",
       "rank": 3,
-      "url": "https://link.coupang.com/a/h414tps5kW",
+      "url": "https://link.coupang.com/a/jpwOOnE9ng",
       "priceChange": 0.0,
-      "previousPrice": 6700.0,
-      "previousDate": "2026-10-22",
-      "optionKey": "3158599929",
+      "previousPrice": 3990.0,
+      "previousDate": "2026-12-11",
+      "optionKey": "92337871553",
       "reviewReason": null,
-      "observedAt": "2026-10-23T18:01:06+09:00",
+      "observedAt": "2026-12-12T10:55:00+09:00",
       "stale": false,
       "priceHistory": [
         {
-          "date": "2026-10-18",
-          "price": 6700.0
+          "date": "2026-11-19",
+          "price": 3990.0
         },
         {
-          "date": "2026-10-19",
-          "price": 6700.0
+          "date": "2026-11-20",
+          "price": 3990.0
         },
         {
-          "date": "2026-10-20",
-          "price": 6700.0
+          "date": "2026-11-21",
+          "price": 3990.0
         },
         {
-          "date": "2026-10-21",
-          "price": 6700.0
+          "date": "2026-11-22",
+          "price": 3990.0
         },
         {
-          "date": "2026-10-22",
-          "price": 6700.0
+          "date": "2026-11-23",
+          "price": 3990.0
         },
         {
-          "date": "2026-10-23",
-          "price": 6700.0
+          "date": "2026-11-24",
+          "price": 3990.0
+        },
+        {
+          "date": "2026-12-05",
+          "price": 3990.0
+        },
+        {
+          "date": "2026-12-10",
+          "price": 3990.0
+        },
+        {
+          "date": "2026-12-11",
+          "price": 3990.0
+        },
+        {
+          "date": "2026-12-12",
+          "price": 3990.0
         }
       ],
-      "observationDays": 6,
-      "observedLow": 6700.0,
+      "observationDays": 10,
+      "observedLow": 3990.0,
       "atObservedLow": true,
-      "rankChange": 2,
-      "previousRankDate": "2026-10-22",
+      "rankChange": -1,
+      "previousRankDate": "2026-12-11",
       "recommendReasons": [
-        "관측 6일 중 최저가와 같음",
-        "카테고리 목록 2계단 상승"
+        "관측 10일 중 최저가와 같음"
       ],
-      "recommendScore": 26,
-      "catalogNumber": "011",
-      "relatedPostUrl": "https://www.threads.com/@sallim.select/post/DexpTqbE5N1"
+      "recommendScore": 20,
+      "catalogNumber": "104"
     },
     {
-      "id": "5471859034",
-      "name": "코멧 니트릴장갑 화이트",
-      "price": 6990.0,
-      "image": "https://image6.coupangcdn.com/image/retail/images/1346809547486-d04d6dbe-92ce-4539-9857-a16e1756b25c.jpg",
+      "id": "7134558328",
+      "name": "크리넥스 안심 3겹 키친타올",
+      "price": 6820.0,
+      "image": "https://image14.coupangcdn.com/image/retail/images/212202820595125-a3283e0c-7c03-4898-b6ae-731fc724862a.png",
       "category": "주방",
       "rocket": true,
       "source": "카테고리 베스트",
       "rank": 4,
-      "url": "https://link.coupang.com/a/h414tsHdKe",
+      "url": "https://link.coupang.com/a/jpwOOqLsXd",
       "priceChange": 0.0,
-      "previousPrice": 6990.0,
-      "previousDate": "2026-10-22",
-      "optionKey": "75698278665",
+      "previousPrice": 6820.0,
+      "previousDate": "2026-12-11",
+      "optionKey": "3158599929",
       "reviewReason": null,
-      "observedAt": "2026-10-23T18:01:06+09:00",
+      "observedAt": "2026-12-12T10:55:00+09:00",
       "stale": false,
       "priceHistory": [
         {
-          "date": "2026-10-17",
-          "price": 7990.0
+          "date": "2026-11-19",
+          "price": 6700.0
         },
         {
-          "date": "2026-10-18",
-          "price": 7990.0
+          "date": "2026-11-20",
+          "price": 5950.0
         },
         {
-          "date": "2026-10-19",
-          "price": 7990.0
+          "date": "2026-11-23",
+          "price": 5950.0
         },
         {
-          "date": "2026-10-20",
-          "price": 7990.0
+          "date": "2026-11-24",
+          "price": 5950.0
         },
         {
-          "date": "2026-10-21",
-          "price": 7990.0
+          "date": "2026-11-25",
+          "price": 5950.0
         },
         {
-          "date": "2026-10-22",
-          "price": 6990.0
+          "date": "2026-11-26",
+          "price": 5950.0
         },
         {
-          "date": "2026-10-23",
-          "price": 6990.0
+          "date": "2026-11-27",
+          "price": 6880.0
+        },
+        {
+          "date": "2026-11-28",
+          "price": 6820.0
+        },
+        {
+          "date": "2026-11-29",
+          "price": 6820.0
+        },
+        {
+          "date": "2026-11-30",
+          "price": 6820.0
+        },
+        {
+          "date": "2026-12-01",
+          "price": 6820.0
+        },
+        {
+          "date": "2026-12-02",
+          "price": 6820.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 6820.0
+        },
+        {
+          "date": "2026-12-04",
+          "price": 6820.0
+        },
+        {
+          "date": "2026-12-05",
+          "price": 6820.0
+        },
+        {
+          "date": "2026-12-06",
+          "price": 6820.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 6820.0
+        },
+        {
+          "date": "2026-12-08",
+          "price": 6820.0
+        },
+        {
+          "date": "2026-12-09",
+          "price": 6820.0
+        },
+        {
+          "date": "2026-12-10",
+          "price": 6820.0
+        },
+        {
+          "date": "2026-12-11",
+          "price": 6820.0
+        },
+        {
+          "date": "2026-12-12",
+          "price": 6820.0
         }
       ],
-      "observationDays": 7,
-      "observedLow": 6990.0,
-      "atObservedLow": true,
-      "rankChange": 2,
-      "previousRankDate": "2026-10-22",
-      "recommendReasons": [
-        "관측 7일 중 최저가와 같음",
-        "카테고리 목록 2계단 상승"
-      ],
-      "recommendScore": 26,
-      "catalogNumber": "047",
-      "relatedPostUrl": "https://www.threads.com/@sallim.select/post/De0OGbPE6EI"
+      "observationDays": 22,
+      "observedLow": 5950.0,
+      "atObservedLow": false,
+      "rankChange": -1,
+      "previousRankDate": "2026-12-11",
+      "recommendReasons": [],
+      "recommendScore": 0,
+      "catalogNumber": "011"
     },
     {
-      "id": "7825654282",
-      "name": "크린랩 롤백 25cm x 35cm",
-      "price": 7270.0,
-      "image": "https://image11.coupangcdn.com/image/retail/images/392545394552626-29401e94-bf64-47f1-b757-343fa07496fe.jpg",
+      "id": "7572829529",
+      "name": "모나리자 스마트 다용도 키친타올 250매",
+      "price": 11230.0,
+      "image": "https://image11.coupangcdn.com/image/vendor_inventory/image_audit/prod/8f120667-db4b-4920-8151-4340a673667a_fixing_v2.png",
       "category": "주방",
       "rocket": true,
       "source": "카테고리 베스트",
       "rank": 5,
-      "url": "https://link.coupang.com/a/h414tvJ6dg",
-      "priceChange": 290.0,
-      "previousPrice": 6980.0,
-      "previousDate": "2026-10-22",
-      "optionKey": "86693839978",
+      "url": "https://link.coupang.com/a/jpwOOuooXA",
+      "priceChange": -1500.0,
+      "previousPrice": 12730.0,
+      "previousDate": "2026-12-11",
+      "optionKey": "90271557299",
       "reviewReason": null,
-      "observedAt": "2026-10-23T18:01:06+09:00",
+      "observedAt": "2026-12-12T10:55:00+09:00",
       "stale": false,
       "priceHistory": [
         {
-          "date": "2026-10-18",
-          "price": 7010.0
+          "date": "2026-11-22",
+          "price": 11230.0
         },
         {
-          "date": "2026-10-20",
-          "price": 6990.0
+          "date": "2026-11-25",
+          "price": 11230.0
         },
         {
-          "date": "2026-10-22",
-          "price": 6980.0
+          "date": "2026-11-26",
+          "price": 11230.0
         },
         {
-          "date": "2026-10-23",
-          "price": 7270.0
+          "date": "2026-11-27",
+          "price": 11230.0
+        },
+        {
+          "date": "2026-11-28",
+          "price": 11230.0
+        },
+        {
+          "date": "2026-12-02",
+          "price": 12730.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 11230.0
+        },
+        {
+          "date": "2026-12-04",
+          "price": 11230.0
+        },
+        {
+          "date": "2026-12-06",
+          "price": 11230.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 11230.0
+        },
+        {
+          "date": "2026-12-10",
+          "price": 12730.0
+        },
+        {
+          "date": "2026-12-11",
+          "price": 12730.0
+        },
+        {
+          "date": "2026-12-12",
+          "price": 11230.0
         }
       ],
-      "observationDays": 4,
-      "observedLow": 6980.0,
-      "atObservedLow": false,
-      "rankChange": 1,
-      "previousRankDate": "2026-10-22",
+      "observationDays": 13,
+      "observedLow": 11230.0,
+      "atObservedLow": true,
+      "rankChange": -1,
+      "previousRankDate": "2026-12-11",
       "recommendReasons": [
-        "카테고리 목록 1계단 상승"
+        "이전 관측보다 1,500원 하락",
+        "관측 13일 중 최저가와 같음"
       ],
-      "recommendScore": 3,
-      "catalogNumber": "012",
-      "relatedPostUrl": "https://www.threads.com/@sallim.select/post/Dev1RgkE0Aw"
+      "recommendScore": 43.56637863315004,
+      "catalogNumber": "105"
     },
     {
       "id": "9445273260",
       "name": "글래드 프레스앤씰 매직랩 일반형",
       "price": 9150.0,
-      "image": "https://img3c.coupangcdn.com/image/retail/images/29559139165282-f705fcbf-d63e-40af-a1a0-f1d4232e2fd9.jpg",
+      "image": "https://image9.coupangcdn.com/image/retail/images/71969709286184-3bc1852a-5d76-4ffd-97c9-f48655c6828f.jpg",
       "category": "주방",
       "rocket": true,
       "source": "카테고리 베스트",
       "rank": 6,
-      "url": "https://link.coupang.com/a/h414tywy4G",
+      "url": "https://link.coupang.com/a/jpwOOxtJNQ",
       "priceChange": 0.0,
       "previousPrice": 9150.0,
-      "previousDate": "2026-10-21",
+      "previousDate": "2026-12-11",
       "optionKey": "3001897577",
       "reviewReason": null,
-      "observedAt": "2026-10-23T18:01:06+09:00",
+      "observedAt": "2026-12-12T10:55:00+09:00",
       "stale": false,
       "priceHistory": [
         {
-          "date": "2026-10-19",
-          "price": 7600.0
-        },
-        {
-          "date": "2026-10-20",
+          "date": "2026-11-19",
           "price": 9150.0
         },
         {
-          "date": "2026-10-21",
+          "date": "2026-11-20",
           "price": 9150.0
         },
         {
-          "date": "2026-10-23",
+          "date": "2026-11-21",
+          "price": 9150.0
+        },
+        {
+          "date": "2026-11-23",
+          "price": 9150.0
+        },
+        {
+          "date": "2026-11-24",
+          "price": 9150.0
+        },
+        {
+          "date": "2026-11-25",
+          "price": 9150.0
+        },
+        {
+          "date": "2026-11-26",
+          "price": 9150.0
+        },
+        {
+          "date": "2026-11-28",
+          "price": 9150.0
+        },
+        {
+          "date": "2026-11-29",
+          "price": 9150.0
+        },
+        {
+          "date": "2026-11-30",
+          "price": 9150.0
+        },
+        {
+          "date": "2026-12-01",
+          "price": 9150.0
+        },
+        {
+          "date": "2026-12-02",
+          "price": 9150.0
+        },
+        {
+          "date": "2026-12-04",
+          "price": 9150.0
+        },
+        {
+          "date": "2026-12-05",
+          "price": 9150.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 9150.0
+        },
+        {
+          "date": "2026-12-08",
+          "price": 9150.0
+        },
+        {
+          "date": "2026-12-09",
+          "price": 9150.0
+        },
+        {
+          "date": "2026-12-10",
+          "price": 9150.0
+        },
+        {
+          "date": "2026-12-11",
+          "price": 9150.0
+        },
+        {
+          "date": "2026-12-12",
           "price": 9150.0
         }
       ],
-      "observationDays": 4,
-      "observedLow": 7600.0,
-      "atObservedLow": false,
+      "observationDays": 20,
+      "observedLow": 9150.0,
+      "atObservedLow": true,
       "rankChange": -1,
-      "previousRankDate": "2026-10-22",
-      "recommendReasons": [],
-      "recommendScore": 0,
-      "catalogNumber": "048",
-      "relatedPostUrl": "https://www.threads.com/@sallim.select/post/DeybYDeE1J6"
+      "previousRankDate": "2026-12-11",
+      "recommendReasons": [
+        "관측 20일 중 최저가와 같음"
+      ],
+      "recommendScore": 20,
+      "catalogNumber": "048"
     },
     {
-      "id": "9682171979",
-      "name": "브리타 정수기 필터 막스트라 프로 퓨어 퍼포먼스 3p",
-      "price": 21900.0,
-      "image": "https://image15.coupangcdn.com/image/retail/images/9591836727990-8c6324b4-4e94-4942-a4ea-e2374e1a1289.jpg",
+      "id": "9055230703",
+      "name": "스파클 종이컵 185ml",
+      "price": 9690.0,
+      "image": "https://img4c.coupangcdn.com/image/vendor_inventory/c815/52b21d2f0b1d4fcfecfe3eedaa33b1dd5f7d21f1125330caa0aa6d8e77c3.jpg",
       "category": "주방",
-      "rocket": true,
+      "rocket": false,
       "source": "카테고리 베스트",
       "rank": 7,
-      "url": "https://link.coupang.com/a/h414tAVAv6",
-      "priceChange": 70.0,
-      "previousPrice": 21830.0,
-      "previousDate": "2026-10-22",
-      "optionKey": "90781295338",
+      "url": "https://link.coupang.com/a/jpwOOAq6ea",
+      "priceChange": 0.0,
+      "previousPrice": 9690.0,
+      "previousDate": "2026-12-09",
+      "optionKey": "93553714655",
       "reviewReason": null,
-      "observedAt": "2026-10-23T18:01:06+09:00",
+      "observedAt": "2026-12-12T10:55:00+09:00",
       "stale": false,
       "priceHistory": [
         {
-          "date": "2026-10-17",
-          "price": 19900.0
+          "date": "2026-11-21",
+          "price": 9690.0
         },
         {
-          "date": "2026-10-18",
-          "price": 20810.0
+          "date": "2026-11-22",
+          "price": 9690.0
         },
         {
-          "date": "2026-10-19",
-          "price": 19900.0
+          "date": "2026-11-23",
+          "price": 9690.0
         },
         {
-          "date": "2026-10-20",
-          "price": 21410.0
+          "date": "2026-11-24",
+          "price": 9690.0
         },
         {
-          "date": "2026-10-21",
-          "price": 21500.0
+          "date": "2026-11-25",
+          "price": 9690.0
         },
         {
-          "date": "2026-10-22",
-          "price": 21830.0
+          "date": "2026-11-26",
+          "price": 9690.0
         },
         {
-          "date": "2026-10-23",
-          "price": 21900.0
+          "date": "2026-11-27",
+          "price": 9690.0
+        },
+        {
+          "date": "2026-11-28",
+          "price": 9690.0
+        },
+        {
+          "date": "2026-11-29",
+          "price": 9690.0
+        },
+        {
+          "date": "2026-11-30",
+          "price": 9690.0
+        },
+        {
+          "date": "2026-12-01",
+          "price": 9690.0
+        },
+        {
+          "date": "2026-12-02",
+          "price": 9690.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 9690.0
+        },
+        {
+          "date": "2026-12-05",
+          "price": 9690.0
+        },
+        {
+          "date": "2026-12-06",
+          "price": 9690.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 9690.0
+        },
+        {
+          "date": "2026-12-08",
+          "price": 9690.0
+        },
+        {
+          "date": "2026-12-09",
+          "price": 9690.0
+        },
+        {
+          "date": "2026-12-12",
+          "price": 9690.0
         }
       ],
-      "observationDays": 7,
-      "observedLow": 19900.0,
-      "atObservedLow": false,
-      "rankChange": 0,
-      "previousRankDate": "2026-10-22",
-      "recommendReasons": [],
-      "recommendScore": 0,
-      "catalogNumber": "013"
+      "observationDays": 19,
+      "observedLow": 9690.0,
+      "atObservedLow": true,
+      "rankChange": -3,
+      "previousRankDate": "2026-12-09",
+      "recommendReasons": [
+        "관측 19일 중 최저가와 같음"
+      ],
+      "recommendScore": 20,
+      "catalogNumber": "015"
     },
     {
       "id": "7852115435",
       "name": "코멧 도톰한 엠보싱 위생장갑",
       "price": 9990.0,
-      "image": "https://img1a.coupangcdn.com/image/1025_amir_coupang_oct_80k/2671/5a372705a64e09b63f9811e855d442f3d3558a668e7d49129ec7eda472d5.jpg",
+      "image": "https://image14.coupangcdn.com/image/1025_amir_coupang_oct_80k/2671/5a372705a64e09b63f9811e855d442f3d3558a668e7d49129ec7eda472d5.jpg",
       "category": "주방",
       "rocket": true,
       "source": "카테고리 베스트",
       "rank": 8,
-      "url": "https://link.coupang.com/a/h414t9Qfv2",
+      "url": "https://link.coupang.com/a/jpwOP1rLWK",
       "priceChange": 0.0,
       "previousPrice": 9990.0,
-      "previousDate": "2026-10-22",
+      "previousDate": "2026-12-10",
       "optionKey": "4226718248",
       "reviewReason": null,
-      "observedAt": "2026-10-23T18:01:06+09:00",
+      "observedAt": "2026-12-12T10:55:00+09:00",
       "stale": false,
       "priceHistory": [
         {
-          "date": "2026-10-17",
+          "date": "2026-11-20",
           "price": 9990.0
         },
         {
-          "date": "2026-10-18",
+          "date": "2026-11-23",
           "price": 9990.0
         },
         {
-          "date": "2026-10-19",
+          "date": "2026-11-25",
           "price": 9990.0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-11-26",
           "price": 9990.0
         },
         {
-          "date": "2026-10-21",
+          "date": "2026-12-02",
+          "price": 9490.0
+        },
+        {
+          "date": "2026-12-10",
           "price": 9990.0
         },
         {
-          "date": "2026-10-22",
-          "price": 9990.0
-        },
-        {
-          "date": "2026-10-23",
+          "date": "2026-12-12",
           "price": 9990.0
         }
       ],
       "observationDays": 7,
-      "observedLow": 9990.0,
-      "atObservedLow": true,
-      "rankChange": 0,
-      "previousRankDate": "2026-10-22",
-      "recommendReasons": [
-        "관측 7일 중 최저가와 같음"
-      ],
-      "recommendScore": 20,
-      "catalogNumber": "014",
-      "relatedPostUrl": "https://www.threads.com/@sallim.select/post/De1L6KsE5Lx"
+      "observedLow": 9490.0,
+      "atObservedLow": false,
+      "rankChange": -1,
+      "previousRankDate": "2026-12-10",
+      "recommendReasons": [],
+      "recommendScore": 0,
+      "catalogNumber": "014"
     },
     {
-      "id": "9407932009",
-      "name": "베르데리필 리필 매직캔 호환 리필 쓰레기 봉투 베이비 파우더향 280",
-      "price": 10900.0,
-      "image": "https://img1c.coupangcdn.com/image/retail/images/6949353426791-b6859698-fb80-451d-9a12-f8c71e263bd3.jpg",
+      "id": "8366355412",
+      "name": "매직캔 매직롤 280 화이트 로고 인쇄 리필",
+      "price": 14190.0,
+      "image": "https://img4c.coupangcdn.com/image/retail/images/2024/06/19/17/6/d5eb7c62-d505-418c-9304-fe55417d3066.jpg",
       "category": "생활",
       "rocket": true,
       "source": "카테고리 베스트",
       "rank": 1,
-      "url": "https://link.coupang.com/a/h414uczGP6",
+      "url": "https://link.coupang.com/a/jpwOP37xe0",
       "priceChange": 0.0,
-      "previousPrice": 10900.0,
-      "previousDate": "2026-10-22",
-      "optionKey": "94909139290",
+      "previousPrice": 14190.0,
+      "previousDate": "2026-12-11",
+      "optionKey": "90398752493",
       "reviewReason": null,
-      "observedAt": "2026-10-23T18:01:06+09:00",
+      "observedAt": "2026-12-12T10:55:00+09:00",
       "stale": false,
       "priceHistory": [
         {
-          "date": "2026-10-17",
-          "price": 10900.0
+          "date": "2026-11-19",
+          "price": 14360.0
         },
         {
-          "date": "2026-10-18",
-          "price": 10900.0
+          "date": "2026-11-20",
+          "price": 14360.0
         },
         {
-          "date": "2026-10-19",
-          "price": 10900.0
+          "date": "2026-11-21",
+          "price": 14360.0
         },
         {
-          "date": "2026-10-20",
-          "price": 10900.0
+          "date": "2026-11-22",
+          "price": 14360.0
         },
         {
-          "date": "2026-10-21",
-          "price": 10900.0
+          "date": "2026-11-23",
+          "price": 14360.0
         },
         {
-          "date": "2026-10-22",
-          "price": 10900.0
+          "date": "2026-11-24",
+          "price": 14360.0
         },
         {
-          "date": "2026-10-23",
-          "price": 10900.0
+          "date": "2026-11-25",
+          "price": 14360.0
+        },
+        {
+          "date": "2026-11-26",
+          "price": 14360.0
+        },
+        {
+          "date": "2026-11-27",
+          "price": 14360.0
+        },
+        {
+          "date": "2026-11-28",
+          "price": 14360.0
+        },
+        {
+          "date": "2026-11-29",
+          "price": 12690.0
+        },
+        {
+          "date": "2026-11-30",
+          "price": 12690.0
+        },
+        {
+          "date": "2026-12-01",
+          "price": 14700.0
+        },
+        {
+          "date": "2026-12-02",
+          "price": 14700.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 14700.0
+        },
+        {
+          "date": "2026-12-04",
+          "price": 14700.0
+        },
+        {
+          "date": "2026-12-05",
+          "price": 14700.0
+        },
+        {
+          "date": "2026-12-06",
+          "price": 14700.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 13520.0
+        },
+        {
+          "date": "2026-12-08",
+          "price": 14190.0
+        },
+        {
+          "date": "2026-12-09",
+          "price": 14190.0
+        },
+        {
+          "date": "2026-12-10",
+          "price": 14190.0
+        },
+        {
+          "date": "2026-12-11",
+          "price": 14190.0
+        },
+        {
+          "date": "2026-12-12",
+          "price": 14190.0
         }
       ],
-      "observationDays": 7,
-      "observedLow": 10900.0,
-      "atObservedLow": true,
-      "rankChange": 0,
-      "previousRankDate": "2026-10-22",
+      "observationDays": 24,
+      "observedLow": 12690.0,
+      "atObservedLow": false,
+      "rankChange": 5,
+      "previousRankDate": "2026-12-11",
       "recommendReasons": [
-        "관측 7일 중 최저가와 같음"
+        "카테고리 목록 5계단 상승"
       ],
-      "recommendScore": 20,
-      "catalogNumber": "016",
-      "relatedPostUrl": "https://www.threads.com/@sallim.select/post/DewCTizE0Rt"
+      "recommendScore": 15,
+      "catalogNumber": "106"
     },
     {
-      "id": "8703221845",
-      "name": "매직캔 280 그린 로고리필 기저귀 쓰레기봉투",
-      "price": 21000.0,
-      "image": "https://image9.coupangcdn.com/image/retail/images/713346207073968-584cf134-0f7e-499c-8ad1-5c3d9e059b61.jpg",
+      "id": "9775319673",
+      "name": "매직캔 250 그린 로고리필 기저귀 쓰레기봉투",
+      "price": 16600.0,
+      "image": "https://image4.coupangcdn.com/image/retail/images/100605017223404-f0bb1a24-6dca-4c2c-9542-9d15cc1ba9ba.jpg",
       "category": "생활",
       "rocket": true,
       "source": "카테고리 베스트",
       "rank": 2,
-      "url": "https://link.coupang.com/a/h414ufnZIq",
-      "priceChange": 0.0,
-      "previousPrice": 21000.0,
-      "previousDate": "2026-10-22",
-      "optionKey": "3000064335",
+      "url": "https://link.coupang.com/a/jpwOP7dQOW",
+      "priceChange": 1480.0,
+      "previousPrice": 15120.0,
+      "previousDate": "2026-12-11",
+      "optionKey": "3000064341",
       "reviewReason": null,
-      "observedAt": "2026-10-23T18:01:06+09:00",
+      "observedAt": "2026-12-12T10:55:00+09:00",
       "stale": false,
       "priceHistory": [
         {
-          "date": "2026-10-17",
-          "price": 19500.0
+          "date": "2026-11-20",
+          "price": 16500.0
         },
         {
-          "date": "2026-10-18",
-          "price": 19500.0
+          "date": "2026-11-21",
+          "price": 16500.0
         },
         {
-          "date": "2026-10-19",
-          "price": 19500.0
+          "date": "2026-11-22",
+          "price": 16500.0
         },
         {
-          "date": "2026-10-20",
-          "price": 19500.0
+          "date": "2026-11-23",
+          "price": 15490.0
         },
         {
-          "date": "2026-10-21",
-          "price": 19500.0
+          "date": "2026-11-24",
+          "price": 15490.0
         },
         {
-          "date": "2026-10-22",
-          "price": 21000.0
+          "date": "2026-11-25",
+          "price": 15150.0
         },
         {
-          "date": "2026-10-23",
-          "price": 21000.0
+          "date": "2026-11-26",
+          "price": 15150.0
+        },
+        {
+          "date": "2026-11-27",
+          "price": 15150.0
+        },
+        {
+          "date": "2026-11-28",
+          "price": 15150.0
+        },
+        {
+          "date": "2026-11-29",
+          "price": 15150.0
+        },
+        {
+          "date": "2026-11-30",
+          "price": 15150.0
+        },
+        {
+          "date": "2026-12-01",
+          "price": 15150.0
+        },
+        {
+          "date": "2026-12-02",
+          "price": 15150.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 15150.0
+        },
+        {
+          "date": "2026-12-04",
+          "price": 15200.0
+        },
+        {
+          "date": "2026-12-05",
+          "price": 15120.0
+        },
+        {
+          "date": "2026-12-06",
+          "price": 15120.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 15120.0
+        },
+        {
+          "date": "2026-12-08",
+          "price": 15120.0
+        },
+        {
+          "date": "2026-12-09",
+          "price": 15120.0
+        },
+        {
+          "date": "2026-12-10",
+          "price": 15120.0
+        },
+        {
+          "date": "2026-12-11",
+          "price": 15120.0
+        },
+        {
+          "date": "2026-12-12",
+          "price": 16600.0
         }
       ],
-      "observationDays": 7,
-      "observedLow": 19500.0,
+      "observationDays": 23,
+      "observedLow": 15120.0,
       "atObservedLow": false,
-      "rankChange": 4,
-      "previousRankDate": "2026-10-22",
-      "recommendReasons": [
-        "카테고리 목록 4계단 상승"
-      ],
-      "recommendScore": 12,
-      "catalogNumber": "018",
-      "relatedPostUrl": "https://www.threads.com/@sallim.select/post/DetdgsdE6dc"
+      "rankChange": 0,
+      "previousRankDate": "2026-12-11",
+      "recommendReasons": [],
+      "recommendScore": 0,
+      "catalogNumber": "107"
     },
     {
       "id": "9735711313",
       "name": "대륜이앤티 280시리즈 매직 리필 호환 향균 베이비파우더향",
-      "price": 23220.0,
-      "image": "https://image12.coupangcdn.com/image/vendor_inventory/a110/3810d666dc0e3ada3e1ba7dc1ed476313f011a14b8a44c603f7f0c05d137.png",
+      "price": 20760.0,
+      "image": "https://image14.coupangcdn.com/image/vendor_inventory/a110/3810d666dc0e3ada3e1ba7dc1ed476313f011a14b8a44c603f7f0c05d137.png",
       "category": "생활",
       "rocket": true,
       "source": "카테고리 베스트",
       "rank": 3,
-      "url": "https://link.coupang.com/a/h414uhZUke",
+      "url": "https://link.coupang.com/a/jpwOQaQMPk",
       "priceChange": 0.0,
-      "previousPrice": 23220.0,
-      "previousDate": "2026-10-22",
+      "previousPrice": 20760.0,
+      "previousDate": "2026-12-11",
       "optionKey": "89119405007",
       "reviewReason": null,
-      "observedAt": "2026-10-23T18:01:06+09:00",
+      "observedAt": "2026-12-12T10:55:00+09:00",
       "stale": false,
       "priceHistory": [
         {
-          "date": "2026-10-17",
-          "price": 23220.0
+          "date": "2026-11-20",
+          "price": 24060.0
         },
         {
-          "date": "2026-10-18",
-          "price": 23220.0
+          "date": "2026-11-21",
+          "price": 24060.0
         },
         {
-          "date": "2026-10-19",
-          "price": 23220.0
+          "date": "2026-11-22",
+          "price": 24060.0
         },
         {
-          "date": "2026-10-20",
-          "price": 23220.0
+          "date": "2026-11-23",
+          "price": 24060.0
         },
         {
-          "date": "2026-10-21",
-          "price": 23220.0
+          "date": "2026-11-24",
+          "price": 24060.0
         },
         {
-          "date": "2026-10-22",
-          "price": 23220.0
+          "date": "2026-11-25",
+          "price": 24060.0
         },
         {
-          "date": "2026-10-23",
-          "price": 23220.0
+          "date": "2026-11-26",
+          "price": 24060.0
+        },
+        {
+          "date": "2026-11-27",
+          "price": 24060.0
+        },
+        {
+          "date": "2026-11-28",
+          "price": 24060.0
+        },
+        {
+          "date": "2026-11-29",
+          "price": 24060.0
+        },
+        {
+          "date": "2026-11-30",
+          "price": 24060.0
+        },
+        {
+          "date": "2026-12-01",
+          "price": 24060.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 20730.0
+        },
+        {
+          "date": "2026-12-05",
+          "price": 20730.0
+        },
+        {
+          "date": "2026-12-06",
+          "price": 20730.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 20860.0
+        },
+        {
+          "date": "2026-12-09",
+          "price": 20760.0
+        },
+        {
+          "date": "2026-12-10",
+          "price": 20760.0
+        },
+        {
+          "date": "2026-12-11",
+          "price": 20760.0
+        },
+        {
+          "date": "2026-12-12",
+          "price": 20760.0
         }
       ],
-      "observationDays": 7,
-      "observedLow": 23220.0,
-      "atObservedLow": true,
+      "observationDays": 20,
+      "observedLow": 20730.0,
+      "atObservedLow": false,
       "rankChange": 0,
-      "previousRankDate": "2026-10-22",
-      "recommendReasons": [
-        "관측 7일 중 최저가와 같음"
-      ],
-      "recommendScore": 20,
-      "catalogNumber": "017",
-      "relatedPostUrl": "https://www.threads.com/@sallim.select/post/DeyExPsk96f"
+      "previousRankDate": "2026-12-11",
+      "recommendReasons": [],
+      "recommendScore": 0,
+      "catalogNumber": "017"
     },
     {
       "id": "8520281997",
       "name": "프로그 향기나는 기저귀봉투 베이비파우더향 100p",
       "price": 5560.0,
-      "image": "https://image9.coupangcdn.com/image/retail/images/845662615684342-71e8e3ea-eed1-4cd9-a597-ed0bc1075465.jpg",
+      "image": "https://image15.coupangcdn.com/image/retail/images/845662615684342-71e8e3ea-eed1-4cd9-a597-ed0bc1075465.jpg",
       "category": "생활",
       "rocket": true,
       "source": "카테고리 베스트",
       "rank": 4,
-      "url": "https://link.coupang.com/a/h414ulLoYK",
+      "url": "https://link.coupang.com/a/jpwOQduiw8",
       "priceChange": 0.0,
       "previousPrice": 5560.0,
-      "previousDate": "2026-10-22",
+      "previousDate": "2026-12-11",
       "optionKey": "3361346762",
       "reviewReason": null,
-      "observedAt": "2026-10-23T18:01:06+09:00",
+      "observedAt": "2026-12-12T10:55:00+09:00",
       "stale": false,
       "priceHistory": [
         {
-          "date": "2026-10-17",
+          "date": "2026-11-19",
           "price": 5560.0
         },
         {
-          "date": "2026-10-18",
+          "date": "2026-11-20",
           "price": 5560.0
         },
         {
-          "date": "2026-10-19",
+          "date": "2026-11-21",
           "price": 5560.0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-11-22",
           "price": 5560.0
         },
         {
-          "date": "2026-10-21",
+          "date": "2026-11-23",
           "price": 5560.0
         },
         {
-          "date": "2026-10-22",
+          "date": "2026-11-24",
           "price": 5560.0
         },
         {
-          "date": "2026-10-23",
+          "date": "2026-11-25",
+          "price": 5560.0
+        },
+        {
+          "date": "2026-11-26",
+          "price": 5560.0
+        },
+        {
+          "date": "2026-11-27",
+          "price": 5560.0
+        },
+        {
+          "date": "2026-11-28",
+          "price": 5560.0
+        },
+        {
+          "date": "2026-11-29",
+          "price": 5560.0
+        },
+        {
+          "date": "2026-11-30",
+          "price": 5560.0
+        },
+        {
+          "date": "2026-12-01",
+          "price": 5560.0
+        },
+        {
+          "date": "2026-12-02",
+          "price": 5560.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 5560.0
+        },
+        {
+          "date": "2026-12-04",
+          "price": 5560.0
+        },
+        {
+          "date": "2026-12-05",
+          "price": 5560.0
+        },
+        {
+          "date": "2026-12-06",
+          "price": 5560.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 5560.0
+        },
+        {
+          "date": "2026-12-08",
+          "price": 5560.0
+        },
+        {
+          "date": "2026-12-09",
+          "price": 5560.0
+        },
+        {
+          "date": "2026-12-10",
+          "price": 5560.0
+        },
+        {
+          "date": "2026-12-11",
+          "price": 5560.0
+        },
+        {
+          "date": "2026-12-12",
           "price": 5560.0
         }
       ],
-      "observationDays": 7,
+      "observationDays": 24,
       "observedLow": 5560.0,
       "atObservedLow": true,
       "rankChange": 0,
-      "previousRankDate": "2026-10-22",
+      "previousRankDate": "2026-12-11",
       "recommendReasons": [
-        "관측 7일 중 최저가와 같음"
+        "관측 24일 중 최저가와 같음"
       ],
       "recommendScore": 20,
-      "catalogNumber": "020",
-      "relatedPostUrl": "https://www.threads.com/@sallim.select/post/DeqCRGqE60W"
+      "catalogNumber": "020"
     },
     {
       "id": "9535412530",
       "name": "네이쳐러브메레 일회용 아기턱받이",
       "price": 4400.0,
-      "image": "https://image14.coupangcdn.com/image/retail/images/337280602122349-df246567-ad42-4aa6-b31b-5f3018a51bf5.jpg",
+      "image": "https://img1a.coupangcdn.com/image/retail/images/337280602122349-df246567-ad42-4aa6-b31b-5f3018a51bf5.jpg",
       "category": "생활",
       "rocket": true,
       "source": "카테고리 베스트",
       "rank": 5,
-      "url": "https://link.coupang.com/a/h414uYh8HQ",
+      "url": "https://link.coupang.com/a/jpwORNpUpo",
       "priceChange": 0.0,
       "previousPrice": 4400.0,
-      "previousDate": "2026-10-22",
+      "previousDate": "2026-12-11",
       "optionKey": "95390486098",
       "reviewReason": null,
-      "observedAt": "2026-10-23T18:01:06+09:00",
+      "observedAt": "2026-12-12T10:55:00+09:00",
       "stale": false,
       "priceHistory": [
         {
-          "date": "2026-10-18",
+          "date": "2026-11-19",
           "price": 4400.0
         },
         {
-          "date": "2026-10-19",
+          "date": "2026-11-20",
           "price": 4400.0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-11-21",
           "price": 4400.0
         },
         {
-          "date": "2026-10-21",
+          "date": "2026-11-22",
           "price": 4400.0
         },
         {
-          "date": "2026-10-22",
+          "date": "2026-11-23",
           "price": 4400.0
         },
         {
-          "date": "2026-10-23",
+          "date": "2026-11-24",
+          "price": 4400.0
+        },
+        {
+          "date": "2026-11-25",
+          "price": 4400.0
+        },
+        {
+          "date": "2026-11-26",
+          "price": 4400.0
+        },
+        {
+          "date": "2026-11-27",
+          "price": 4400.0
+        },
+        {
+          "date": "2026-11-28",
+          "price": 4400.0
+        },
+        {
+          "date": "2026-11-29",
+          "price": 4400.0
+        },
+        {
+          "date": "2026-11-30",
+          "price": 4400.0
+        },
+        {
+          "date": "2026-12-01",
+          "price": 4400.0
+        },
+        {
+          "date": "2026-12-02",
+          "price": 4400.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 4400.0
+        },
+        {
+          "date": "2026-12-04",
+          "price": 4400.0
+        },
+        {
+          "date": "2026-12-05",
+          "price": 4400.0
+        },
+        {
+          "date": "2026-12-06",
+          "price": 4400.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 4400.0
+        },
+        {
+          "date": "2026-12-08",
+          "price": 4400.0
+        },
+        {
+          "date": "2026-12-09",
+          "price": 4400.0
+        },
+        {
+          "date": "2026-12-10",
+          "price": 4400.0
+        },
+        {
+          "date": "2026-12-11",
+          "price": 4400.0
+        },
+        {
+          "date": "2026-12-12",
           "price": 4400.0
         }
       ],
-      "observationDays": 6,
+      "observationDays": 24,
       "observedLow": 4400.0,
       "atObservedLow": true,
       "rankChange": 0,
-      "previousRankDate": "2026-10-22",
+      "previousRankDate": "2026-12-11",
       "recommendReasons": [
-        "관측 6일 중 최저가와 같음"
+        "관측 24일 중 최저가와 같음"
       ],
       "recommendScore": 20,
       "catalogNumber": "019"
     },
     {
-      "id": "8703221845",
-      "name": "매직캔 휴지통 27리터 M280 MJ280 MH280 리필 봉투 280RB",
-      "price": 13400.0,
-      "image": "https://img1c.coupangcdn.com/image/vendor_inventory/image_audit/stage/manual/1e3314b5f9551437883ad3882f1ddd6e84295adc9786ea511ec60c03533e_1790931808650.jpg",
+      "id": "1352914251",
+      "name": "이지캔 매직 공용 리필 280 쓰레기봉투",
+      "price": 14000.0,
+      "image": "https://image15.coupangcdn.com/image/retail/images/99346191473095-eaaaa26d-051d-4fa7-9a2b-784075161a20.jpg",
       "category": "생활",
       "rocket": true,
       "source": "카테고리 베스트",
       "rank": 6,
-      "url": "https://link.coupang.com/a/h414u06hZA",
+      "url": "https://link.coupang.com/a/jpwORQJYqW",
       "priceChange": 0.0,
-      "previousPrice": 13400.0,
-      "previousDate": "2026-10-22",
-      "optionKey": "93773903106",
+      "previousPrice": 14000.0,
+      "previousDate": "2026-12-11",
+      "optionKey": "70184244029",
       "reviewReason": null,
-      "observedAt": "2026-10-23T18:01:06+09:00",
+      "observedAt": "2026-12-12T10:55:00+09:00",
       "stale": false,
       "priceHistory": [
         {
-          "date": "2026-10-17",
-          "price": 12700.0
+          "date": "2026-11-19",
+          "price": 14900.0
         },
         {
-          "date": "2026-10-18",
-          "price": 12860.0
+          "date": "2026-11-24",
+          "price": 14900.0
         },
         {
-          "date": "2026-10-19",
-          "price": 13000.0
+          "date": "2026-11-25",
+          "price": 14900.0
         },
         {
-          "date": "2026-10-20",
-          "price": 13000.0
+          "date": "2026-11-26",
+          "price": 14900.0
         },
         {
-          "date": "2026-10-21",
-          "price": 13400.0
+          "date": "2026-11-27",
+          "price": 14900.0
         },
         {
-          "date": "2026-10-22",
-          "price": 13400.0
+          "date": "2026-11-28",
+          "price": 15900.0
         },
         {
-          "date": "2026-10-23",
-          "price": 13400.0
+          "date": "2026-11-29",
+          "price": 15900.0
+        },
+        {
+          "date": "2026-11-30",
+          "price": 15900.0
+        },
+        {
+          "date": "2026-12-01",
+          "price": 14000.0
+        },
+        {
+          "date": "2026-12-02",
+          "price": 14000.0
+        },
+        {
+          "date": "2026-12-05",
+          "price": 14000.0
+        },
+        {
+          "date": "2026-12-06",
+          "price": 14000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 14000.0
+        },
+        {
+          "date": "2026-12-08",
+          "price": 14000.0
+        },
+        {
+          "date": "2026-12-09",
+          "price": 14000.0
+        },
+        {
+          "date": "2026-12-10",
+          "price": 14000.0
+        },
+        {
+          "date": "2026-12-11",
+          "price": 14000.0
+        },
+        {
+          "date": "2026-12-12",
+          "price": 14000.0
         }
       ],
-      "observationDays": 7,
-      "observedLow": 12700.0,
-      "atObservedLow": false,
-      "rankChange": 0,
-      "previousRankDate": "2026-10-22",
-      "recommendReasons": [],
-      "recommendScore": 0,
-      "catalogNumber": "018",
-      "relatedPostUrl": "https://www.threads.com/@sallim.select/post/DetdgsdE6dc"
+      "observationDays": 18,
+      "observedLow": 14000.0,
+      "atObservedLow": true,
+      "rankChange": 1,
+      "previousRankDate": "2026-12-11",
+      "recommendReasons": [
+        "관측 18일 중 최저가와 같음",
+        "카테고리 목록 1계단 상승"
+      ],
+      "recommendScore": 23,
+      "catalogNumber": "085"
     },
     {
-      "id": "116693219",
-      "name": "오즈맘 유아동용 가제손수건 10p",
-      "price": 7200.0,
-      "image": "https://img5a.coupangcdn.com/image/vendor_inventory/7516/c74df08c118d8ce8332bb3e8c1bf82d6a8f1d674a23733bef4ebde6dbe92.jpg",
+      "id": "8366355412",
+      "name": "매직캔 매직롤 정품 3겹 리필 250 실속형",
+      "price": 13880.0,
+      "image": "https://image5.coupangcdn.com/image/retail/images/606795999732191-c47cbbf8-7b7f-48f3-a3ad-17dd419494e7.jpg",
       "category": "생활",
       "rocket": true,
       "source": "카테고리 베스트",
       "rank": 7,
-      "url": "https://link.coupang.com/a/h414u4cbZY",
+      "url": "https://link.coupang.com/a/jpwORT6Upg",
       "priceChange": 0.0,
-      "previousPrice": 7200.0,
-      "previousDate": "2026-10-22",
-      "optionKey": "3852637202",
+      "previousPrice": 13880.0,
+      "previousDate": "2026-12-11",
+      "optionKey": "90435099539",
       "reviewReason": null,
-      "observedAt": "2026-10-23T18:01:06+09:00",
+      "observedAt": "2026-12-12T10:55:00+09:00",
       "stale": false,
       "priceHistory": [
         {
-          "date": "2026-10-21",
-          "price": 7200.0
+          "date": "2026-11-19",
+          "price": 13880.0
         },
         {
-          "date": "2026-10-22",
-          "price": 7200.0
+          "date": "2026-11-22",
+          "price": 13880.0
         },
         {
-          "date": "2026-10-23",
-          "price": 7200.0
+          "date": "2026-11-23",
+          "price": 13880.0
+        },
+        {
+          "date": "2026-11-25",
+          "price": 13880.0
+        },
+        {
+          "date": "2026-11-26",
+          "price": 13880.0
+        },
+        {
+          "date": "2026-11-27",
+          "price": 13880.0
+        },
+        {
+          "date": "2026-11-28",
+          "price": 13880.0
+        },
+        {
+          "date": "2026-11-29",
+          "price": 13190.0
+        },
+        {
+          "date": "2026-11-30",
+          "price": 13190.0
+        },
+        {
+          "date": "2026-12-01",
+          "price": 13880.0
+        },
+        {
+          "date": "2026-12-02",
+          "price": 13880.0
+        },
+        {
+          "date": "2026-12-04",
+          "price": 13880.0
+        },
+        {
+          "date": "2026-12-05",
+          "price": 13880.0
+        },
+        {
+          "date": "2026-12-06",
+          "price": 13880.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 13880.0
+        },
+        {
+          "date": "2026-12-08",
+          "price": 13880.0
+        },
+        {
+          "date": "2026-12-09",
+          "price": 13880.0
+        },
+        {
+          "date": "2026-12-10",
+          "price": 13880.0
+        },
+        {
+          "date": "2026-12-11",
+          "price": 13880.0
+        },
+        {
+          "date": "2026-12-12",
+          "price": 13880.0
         }
       ],
-      "observationDays": 3,
-      "observedLow": 7200.0,
-      "atObservedLow": true,
-      "rankChange": 0,
-      "previousRankDate": "2026-10-22",
-      "recommendReasons": [
-        "관측 3일 중 최저가와 같음"
-      ],
-      "recommendScore": 20,
-      "catalogNumber": "075",
-      "relatedPostUrl": "https://www.threads.com/@sallim.select/post/DeyxrxLk58s"
+      "observationDays": 20,
+      "observedLow": 13190.0,
+      "atObservedLow": false,
+      "rankChange": -1,
+      "previousRankDate": "2026-12-11",
+      "recommendReasons": [],
+      "recommendScore": 0,
+      "catalogNumber": "106"
     },
     {
       "id": "8510780911",
       "name": "탐사 향기나는 기저귀 쓰레기봉투 베이비파우더향 100p",
       "price": 5000.0,
-      "image": "https://img5c.coupangcdn.com/image/retail/images/1660945635374858-f61b1639-c757-47b3-b871-e79d1d8e1043.jpg",
+      "image": "https://img4c.coupangcdn.com/image/retail/images/1660945635374858-f61b1639-c757-47b3-b871-e79d1d8e1043.jpg",
       "category": "생활",
       "rocket": true,
       "source": "카테고리 베스트",
       "rank": 8,
-      "url": "https://link.coupang.com/a/h414u6SOzs",
+      "url": "https://link.coupang.com/a/jpwORY2bTg",
       "priceChange": 0.0,
       "previousPrice": 5000.0,
-      "previousDate": "2026-10-22",
+      "previousDate": "2026-12-11",
       "optionKey": "91646131047",
       "reviewReason": null,
-      "observedAt": "2026-10-23T18:01:06+09:00",
+      "observedAt": "2026-12-12T10:55:00+09:00",
       "stale": false,
       "priceHistory": [
         {
-          "date": "2026-10-17",
+          "date": "2026-11-19",
           "price": 5000.0
         },
         {
-          "date": "2026-10-18",
+          "date": "2026-11-26",
           "price": 5000.0
         },
         {
-          "date": "2026-10-19",
+          "date": "2026-11-27",
           "price": 5000.0
         },
         {
-          "date": "2026-10-20",
+          "date": "2026-11-28",
           "price": 5000.0
         },
         {
-          "date": "2026-10-22",
+          "date": "2026-11-29",
           "price": 5000.0
         },
         {
-          "date": "2026-10-23",
+          "date": "2026-11-30",
+          "price": 5000.0
+        },
+        {
+          "date": "2026-12-01",
+          "price": 5000.0
+        },
+        {
+          "date": "2026-12-02",
+          "price": 5000.0
+        },
+        {
+          "date": "2026-12-03",
+          "price": 5000.0
+        },
+        {
+          "date": "2026-12-04",
+          "price": 5000.0
+        },
+        {
+          "date": "2026-12-05",
+          "price": 5000.0
+        },
+        {
+          "date": "2026-12-06",
+          "price": 5000.0
+        },
+        {
+          "date": "2026-12-07",
+          "price": 5000.0
+        },
+        {
+          "date": "2026-12-08",
+          "price": 5000.0
+        },
+        {
+          "date": "2026-12-09",
+          "price": 5000.0
+        },
+        {
+          "date": "2026-12-10",
+          "price": 5000.0
+        },
+        {
+          "date": "2026-12-11",
+          "price": 5000.0
+        },
+        {
+          "date": "2026-12-12",
           "price": 5000.0
         }
       ],
-      "observationDays": 6,
+      "observationDays": 18,
       "observedLow": 5000.0,
       "atObservedLow": true,
       "rankChange": 0,
-      "previousRankDate": "2026-10-22",
+      "previousRankDate": "2026-12-11",
       "recommendReasons": [
-        "관측 6일 중 최저가와 같음"
+        "관측 18일 중 최저가와 같음"
       ],
       "recommendScore": 20,
-      "catalogNumber": "037",
-      "relatedPostUrl": "https://www.threads.com/@sallim.select/post/DevEgl1E_4O"
+      "catalogNumber": "037"
     },
     {
-      "id": "7455919074",
-      "name": "베베숲 오리진 유아물티슈 캡형",
-      "price": 13400.0,
-      "image": "https://image6.coupangcdn.com/image/1025_amir_coupang_oct_80k/ca12/9b88a0325a006bc9b76a6d37ced4db41f68d8e9a785b938f18ec4e261202.jpg",
+      "id": "6785205094",
+      "name": "제이엠솔루션 액티브 솔루션 골든캐비어10p + 버드네스트10p + 핑크스네일10p + 젤리피쉬10p 마스크 팩 세트",
+      "price": 21900.0,
+      "image": "https://image7.coupangcdn.com/image/retail/images/121726764443343-d41b8660-7fa3-440b-a9c7-7b58e0b9a35c.jpg",
       "category": "골드박스",
       "rocket": true,
       "source": "골드박스",
       "rank": 1,
-      "url": "https://link.coupang.com/a/h414vauTiC",
+      "url": "https://link.coupang.com/a/jpwOR3ej9M",
       "priceChange": null,
       "previousPrice": null,
       "previousDate": null,
-      "optionKey": "85984112985",
+      "optionKey": "83175720498",
       "reviewReason": null,
-      "observedAt": "2026-10-23T18:01:06+09:00",
+      "observedAt": "2026-12-12T10:55:00+09:00",
       "stale": false,
       "priceHistory": [
         {
-          "date": "2026-10-23",
-          "price": 13400.0
+          "date": "2026-12-12",
+          "price": 21900.0
         }
       ],
       "observationDays": 1,
@@ -1416,31 +2611,31 @@
       "rankChange": null,
       "recommendReasons": [],
       "recommendScore": 0,
-      "catalogNumber": "100"
+      "catalogNumber": "108"
     }
   ],
   "recommendations": [
     {
-      "id": "7134558328",
+      "id": "7572829529",
       "category": "주방",
       "reasons": [
-        "관측 6일 중 최저가와 같음",
-        "카테고리 목록 2계단 상승"
+        "이전 관측보다 1,500원 하락",
+        "관측 13일 중 최저가와 같음"
       ]
     },
     {
-      "id": "5471859034",
-      "category": "주방",
+      "id": "1352914251",
+      "category": "생활",
       "reasons": [
-        "관측 7일 중 최저가와 같음",
-        "카테고리 목록 2계단 상승"
+        "관측 18일 중 최저가와 같음",
+        "카테고리 목록 1계단 상승"
       ]
     },
     {
-      "id": "7984432231",
+      "id": "8691189421",
       "category": "수납",
       "reasons": [
-        "관측 6일 중 최저가와 같음"
+        "관측 24일 중 최저가와 같음"
       ]
     }
   ],

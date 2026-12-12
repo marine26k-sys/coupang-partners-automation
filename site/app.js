@@ -3,7 +3,7 @@ const $=id=>document.getElementById(id);
 let products=[],featured=[],recommendations=[],category='전체',saved=new Set(),compare=new Set();
 try{saved=new Set(JSON.parse(localStorage.getItem('sallim:saved')||'[]').filter(x=>typeof x==='string'));}catch{}
 const escapeHTML=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function safeURL(url,kind){try{const u=new URL(url);if(u.protocol!=='https:')return '';return kind==='image'&&(u.hostname.endsWith('.coupangcdn.com')||u.hostname==='ads-partners.coupang.com')?u.href:kind==='link'&&u.hostname==='link.coupang.com'?u.href:'';}catch{return '';}}
+function safeURL(url,kind){if(kind==='image'&&['gloves.jpg','dayart.jpg'].includes(url))return url;try{const u=new URL(url);if(u.protocol!=='https:')return '';return kind==='image'&&(u.hostname.endsWith('.coupangcdn.com')||u.hostname==='ads-partners.coupang.com')?u.href:kind==='link'&&u.hostname==='link.coupang.com'?u.href:'';}catch{return '';}}
 const price=p=>typeof p.price==='number'?p.price.toLocaleString('ko-KR'):'가격 확인';
 
 function comparisonMarkup(p){
@@ -17,8 +17,8 @@ function comparisonMarkup(p){
 }
 
 function render(){
- const query=$('search').value.trim().toLocaleLowerCase();
- let list=(category==='Threads 소개'?featured:products).filter(p=>(category==='전체'||(category==='추천'&&recommendations.some(r=>r.id===p.id&&r.category===p.category))||(category==='하락'&&typeof p.priceChange==='number'&&p.priceChange<0&&!p.stale)||(category==='저장'?saved.has(p.id):p.category===category))&&(!query || `${p.name} ${p.category} 살림 #${p.catalogNumber||''}`.toLocaleLowerCase().includes(query) || (p.catalogNumber && p.catalogNumber===query.replace(/^(살림\s*)?#?/, '').padStart(3,'0'))));
+ const query=$('search').value.trim().toLocaleLowerCase().replace(/\s+/g,'');
+ let list=(category==='Threads 소개'?featured:products).filter(p=>(category==='전체'||category==='Threads 소개'||(category==='추천'&&recommendations.some(r=>r.id===p.id&&r.category===p.category))||(category==='하락'&&typeof p.priceChange==='number'&&p.priceChange<0&&!p.stale)||(category==='저장'?saved.has(p.id):p.category===category))&&(!query || `${p.name} ${p.category} ${p.id} 살림 #${p.catalogNumber||''}`.toLocaleLowerCase().replace(/\s+/g,'').includes(query) || (p.catalogNumber && p.catalogNumber===query.replace(/^(살림\s*)?#?/, '').padStart(3,'0'))));
  const budget=$('budget').value;
  if(budget!=='all')list=list.filter(p=>typeof p.price==='number'&&p.price>0&&(budget==='10000'?p.price<=10000:budget==='30000'?p.price>10000&&p.price<=30000:p.price>30000));
  if($('sort').value==='low')list.sort((a,b)=>(a.price??Infinity)-(b.price??Infinity));
@@ -32,6 +32,12 @@ function render(){
 $('grid').addEventListener('click',event=>{const button=event.target.closest('button.save');if(!button)return;const id=button.dataset.id;if(saved.has(id))saved.delete(id);else saved.add(id);try{localStorage.setItem('sallim:saved',JSON.stringify([...saved]));}catch{}render();});
 document.querySelectorAll('[data-category]').forEach(button=>button.addEventListener('click',()=>{category=button.dataset.category;document.querySelectorAll('[data-category]').forEach(b=>{b.classList.toggle('active',b===button);b.setAttribute('aria-pressed',String(b===button));});render();}));
 $('budget').addEventListener('change',render);$('search').addEventListener('input',render);$('sort').addEventListener('change',render);
+// Keep manually published videos independent of the rotating bestseller feed.
+const clips=[
+ ['5471859034','코멧 니트릴장갑 화이트','h414tsHdKe','Dg2gNGyDupi','gloves.jpg'],
+ ['8421261167','데이아트 올스텐304 자동물빠짐 세제거치대 수저통세트','jnQ0XMuev6','Dg2e1nEDBC5','dayart.jpg']
+].map(([id,name,key,post,image])=>({id,name,image,category:'주방',url:'https://link.coupang.com/a/'+key,postUrl:'https://www.threads.com/@sallim.select/post/'+post}));
+$('shorts').innerHTML=clips.map(c=>`<article><img src="${c.image}" alt=""><div><strong>${escapeHTML(c.name)}</strong><a href="${c.url}" rel="sponsored noopener" target="_blank">쿠팡에서 가격 보기 ↗</a><a href="${c.postUrl}" target="_blank" rel="noopener">영상 보기</a></div></article>`).join('');
 async function load(){
  let data,cached=false;
  try{const res=await fetch('catalog.json?t='+Date.now(),{signal:AbortSignal.timeout(7000),cache:'no-store'});if(!res.ok)throw new Error('unavailable');data=await res.json();}
@@ -39,6 +45,10 @@ async function load(){
  products=Array.isArray(data.products)?data.products.filter(p=>typeof p.name==='string'&&typeof p.id==='string'&&safeURL(p.url,'link')):[];
  recommendations=Array.isArray(data.recommendations)?data.recommendations:[];
  featured=Array.isArray(data.featured)?data.featured.filter(p=>safeURL(p.url,'link')&&typeof p.name==='string'&&typeof p.id==='string'&&/^https:\/\/www\.threads\.com\//.test(p.postUrl||'')):[];
+ const pinned=new Set(clips.map(p=>p.id));
+ featured=[...clips,...featured.filter(p=>!pinned.has(String(p.productId||p.id)))];
+ const current=new Map(products.map(p=>[p.id,p]));
+ products=[...clips.map(c=>current.has(c.id)?{...current.get(c.id),relatedPostUrl:c.postUrl}:c),...products.filter(p=>!pinned.has(p.id))];
  renderMarketComparison(data.comparisons);
  const date=new Date(data.updatedAt);
  const compared=products.filter(p=>typeof p.priceChange==='number').length;
