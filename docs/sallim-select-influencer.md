@@ -54,3 +54,7 @@ https://link.coupang.com/a/jnQ0XMuev6
 
 - 데이아트 거치대 — 아이보리 민소매
 - 코멧 니트릴장갑 화이트(5471859034) — 네이비 반소매 니트 폴로, 연청 데님. 8초 검수본. AI로 연출한 흰 장갑이며 실물과의 일치 여부는 미확인. [Threads 게시 완료](https://www.threads.com/@sallim.select/post/Dg2gNGyDupi) · [첫 답글](https://www.threads.com/@sallim.select/post/Dg2gQKDGKzS). 본문은 친구에게 팁을 건네듯 자연스러운 반말로 작성하고 제휴 안내를 포함한다. 카탈로그 링크 https://link.coupang.com/a/h414tsHdKe
+
+## Threads 제휴 문구 배치
+
+다음 영상 게시부터 본문에는 긴 쿠팡파트너스 고지문을 반복하지 않는다. 본문 첫머리에 [광고]를 짧게 표시하고, 첫 답글에 상품명, 제휴 링크와 수수료 고지문 전문을 한 번 넣는다.
