@@ -53,4 +53,4 @@ https://link.coupang.com/a/jnQ0XMuev6
 영상마다 상의 색상과 디자인을 바꾸고 이전 의상을 확인한다. 얼굴은 기존 프로필을 기준으로 유지한다. 제품 사진을 겹치지 않고 손동작으로 소개한다.
 
 - 데이아트 거치대 — 아이보리 민소매
-- 코멧 니트릴장갑 화이트(5471859034) — 네이비 반소매 니트 폴로, 연청 데님. 8초 검수본. AI로 연출한 흰 장갑이며 실물과의 일치 여부는 미확인. Threads 미게시. 카탈로그 링크 https://link.coupang.com/a/h414tsHdKe
+- 코멧 니트릴장갑 화이트(5471859034) — 네이비 반소매 니트 폴로, 연청 데님. 8초 검수본. AI로 연출한 흰 장갑이며 실물과의 일치 여부는 미확인. [Threads 게시 완료](https://www.threads.com/@sallim.select/post/Dg2gNGyDupi) · [첫 답글](https://www.threads.com/@sallim.select/post/Dg2gQKDGKzS). 본문은 친구에게 팁을 건네듯 자연스러운 반말로 작성하고 제휴 안내를 포함한다. 카탈로그 링크 https://link.coupang.com/a/h414tsHdKe
